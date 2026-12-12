@@ -1,0 +1,212 @@
+[
+ {
+  "name": "QuantDinger",
+  "link": "https://github.com/OpenByteInc/QuantDinger",
+  "desc": "The most complete open-source, self-hosted Agentic Trading OS—AI research, Python strategies, factor discovery, backtes…",
+  "lang": "toml",
+  "snippet": "[mcp_servers.QuantDinger]\ncommand = \"uvx\"\nargs = [\"--from\", \"git+https://github.com/OpenByteInc/QuantDinger\", \"QuantDinger\"]"
+ },
+ {
+  "name": "binance-trading-bot",
+  "link": "https://github.com/chrisleekr/binance-trading-bot",
+  "desc": "Automated Binance trading bot with pluggable strategies, historical backtesting, a live dashboard, and connect an AI ag…",
+  "lang": "toml",
+  "snippet": "[mcp_servers.binance_trading_bot]\ncommand = \"npx\"\nargs = [\"-y\", \"github:chrisleekr/binance-trading-bot\"]"
+ },
+ {
+  "name": "tradingmcp",
+  "link": "https://github.com/atilaahmettaner/tradingmcp",
+  "desc": "MCP server for market analysis in AI assistants: quotes, options, smart-money analysis, walk-forward backtests and news…",
+  "lang": "toml",
+  "snippet": "[mcp_servers.tradingmcp]\ncommand = \"uvx\"\nargs = [\"--from\", \"git+https://github.com/atilaahmettaner/tradingmcp\", \"tradingmcp\"]"
+ },
+ {
+  "name": "Financial-API",
+  "link": "https://github.com/Hithink-Tech-Org/Financial-API",
+  "desc": "Chinese- or Japanese-language project; see the repo README.",
+  "lang": "toml",
+  "snippet": "[mcp_servers.Financial_API]\n# build per README, then:\ncommand = \"/path/to/Financial-API\""
+ },
+ {
+  "name": "solana-mcp-vybe",
+  "link": "https://github.com/vybenetwork/solana-mcp-vybe",
+  "desc": "Public Solana MCP registry metadata for Vybe Solana API",
+  "lang": "toml",
+  "snippet": "[mcp_servers.solana_mcp_vybe]\n# build per README, then:\ncommand = \"/path/to/solana-mcp-vybe\""
+ },
+ {
+  "name": "stock-api",
+  "link": "https://github.com/zhangxiangliang/stock-api",
+  "desc": "Chinese- or Japanese-language project; see the repo README.",
+  "lang": "toml",
+  "snippet": "[mcp_servers.stock_api]\ncommand = \"npx\"\nargs = [\"-y\", \"github:zhangxiangliang/stock-api\"]"
+ },
+ {
+  "name": "aktools",
+  "link": "https://github.com/akfamily/aktools",
+  "desc": "HTTP API and MCP server for AKShare: fetch financial data from any programming language or AI assistant (Claude, Cursor)",
+  "lang": "toml",
+  "snippet": "[mcp_servers.aktools]\ncommand = \"uvx\"\nargs = [\"--from\", \"git+https://github.com/akfamily/aktools\", \"aktools\"]"
+ },
+ {
+  "name": "tradememory-protocol",
+  "link": "https://github.com/mnemox-ai/tradememory-protocol",
+  "desc": "Decision audit trail + persistent memory for AI trading agents. Outcome-weighted recall, tamper-evident SHA-256 chain w…",
+  "lang": "toml",
+  "snippet": "[mcp_servers.tradememory_protocol]\ncommand = \"uvx\"\nargs = [\"--from\", \"git+https://github.com/mnemox-ai/tradememory-protocol\", \"tradememory-protocol\"]"
+ },
+ {
+  "name": "mcp-server",
+  "link": "https://github.com/financial-datasets/mcp-server",
+  "desc": "An MCP server for interacting with the Financial Datasets stock market API.",
+  "lang": "toml",
+  "snippet": "[mcp_servers.mcp_server]\ncommand = \"uvx\"\nargs = [\"--from\", \"git+https://github.com/financial-datasets/mcp-server\", \"mcp-server\"]"
+ },
+ {
+  "name": "CNEquity",
+  "link": "https://github.com/rootSunc/CNEquity",
+  "desc": "Chinese- or Japanese-language project; see the repo README.",
+  "lang": "toml",
+  "snippet": "[mcp_servers.CNEquity]\ncommand = \"uvx\"\nargs = [\"--from\", \"git+https://github.com/rootSunc/CNEquity\", \"CNEquity\"]"
+ },
+ {
+  "name": "alpaca-mcp-server",
+  "link": "https://github.com/alpacahq/alpaca-mcp-server",
+  "desc": "Alpaca’s official MCP Server lets you trade stocks, ETFs, crypto, and options, run data analysis, and build strategies …",
+  "lang": "toml",
+  "snippet": "[mcp_servers.alpaca_mcp_server]\ncommand = \"uvx\"\nargs = [\"--from\", \"git+https://github.com/alpacahq/alpaca-mcp-server\", \"alpaca-mcp-server\"]"
+ },
+ {
+  "name": "ai-trader",
+  "link": "https://github.com/whchien/ai-trader",
+  "desc": "Backtrader-powered backtesting framework for algorithmic trading, featuring 20+ strategies, multi-market support, CLI t…",
+  "lang": "toml",
+  "snippet": "[mcp_servers.ai_trader]\ncommand = \"uvx\"\nargs = [\"--from\", \"git+https://github.com/whchien/ai-trader\", \"ai-trader\"]"
+ },
+ {
+  "name": "awesome-trading-agents",
+  "link": "https://github.com/LLMQuant/awesome-trading-agents",
+  "desc": "Curated list of LLM-driven trading agents, MCP servers, and agent skills for market research, strategy, and execution.",
+  "lang": "toml",
+  "snippet": "[mcp_servers.awesome_trading_agents]\n# build per README, then:\ncommand = \"/path/to/awesome-trading-agents\""
+ },
+ {
+  "name": "tickdb-unified-realtime-marketdata-api",
+  "link": "https://github.com/TickDB/tickdb-unified-realtime-marketdata-api",
+  "desc": "TickDB: AI-native real time stock API and market data API for US/HK/CN stocks, forex, futures, crypto, indices and comm…",
+  "lang": "toml",
+  "snippet": "[mcp_servers.tickdb_unified_realtime_marketdata_api]\ncommand = \"uvx\"\nargs = [\"--from\", \"git+https://github.com/TickDB/tickdb-unified-realtime-marketdata-api\", \"tickdb-unified-realtime-marketdata-api\"]"
+ },
+ {
+  "name": "kraken-cli",
+  "link": "https://github.com/krakenfx/kraken-cli",
+  "desc": "Trade crypto, tokenized stocks, forex and futures on Kraken from your terminal or your AI agent. Built-in MCP server fo…",
+  "lang": "toml",
+  "snippet": "[mcp_servers.kraken_cli]\n# build per README, then:\ncommand = \"/path/to/kraken-cli\""
+ },
+ {
+  "name": "FinanceMCP",
+  "link": "https://github.com/guangxiangdebizi/FinanceMCP",
+  "desc": "Chinese- or Japanese-language project; see the repo README.",
+  "lang": "toml",
+  "snippet": "[mcp_servers.FinanceMCP]\ncommand = \"npx\"\nargs = [\"-y\", \"github:guangxiangdebizi/FinanceMCP\"]"
+ },
+ {
+  "name": "metatrader-mcp-server",
+  "link": "https://github.com/ariadng/metatrader-mcp-server",
+  "desc": "Model Context Protocol (MCP) to enable AI LLMs to trade using MetaTrader platform",
+  "lang": "toml",
+  "snippet": "[mcp_servers.metatrader_mcp_server]\ncommand = \"uvx\"\nargs = [\"--from\", \"git+https://github.com/ariadng/metatrader-mcp-server\", \"metatrader-mcp-server\"]"
+ },
+ {
+  "name": "yahoo-finance2",
+  "link": "https://github.com/gadicc/yahoo-finance2",
+  "desc": "Unofficial API for Yahoo Finance with CLI, MCP and Agent Skill",
+  "lang": "toml",
+  "snippet": "[mcp_servers.yahoo_finance2]\n# build per README, then:\ncommand = \"/path/to/yahoo-finance2\""
+ },
+ {
+  "name": "WyckoffTradingAgent",
+  "link": "https://github.com/YoungCan-Wang/WyckoffTradingAgent",
+  "desc": "Open-source Wyckoff trading agent and AI stock screener for volume-price analysis, A-share screening, CLI workflows, an…",
+  "lang": "toml",
+  "snippet": "[mcp_servers.WyckoffTradingAgent]\ncommand = \"uvx\"\nargs = [\"--from\", \"git+https://github.com/YoungCan-Wang/WyckoffTradingAgent\", \"WyckoffTradingAgent\"]"
+ },
+ {
+  "name": "polymarket-mcp-server",
+  "link": "https://github.com/caiovicentino/polymarket-mcp-server",
+  "desc": "AI-Powered MCP Server for Polymarket - Enable Claude to trade prediction markets with 45 tools, real-time monitoring, a…",
+  "lang": "toml",
+  "snippet": "[mcp_servers.polymarket_mcp_server]\ncommand = \"uvx\"\nargs = [\"--from\", \"git+https://github.com/caiovicentino/polymarket-mcp-server\", \"polymarket-mcp-server\"]"
+ },
+ {
+  "name": "maverick-mcp",
+  "link": "https://github.com/wshobson/maverick-mcp",
+  "desc": "Stock market MCP server for Yahoo Finance data, technical analysis, portfolio tracking, and Python backtesting. Runs lo…",
+  "lang": "toml",
+  "snippet": "[mcp_servers.maverick_mcp]\ncommand = \"uvx\"\nargs = [\"--from\", \"git+https://github.com/wshobson/maverick-mcp\", \"maverick-mcp\"]"
+ },
+ {
+  "name": "alphasift",
+  "link": "https://github.com/ZhuLinsen/alphasift",
+  "desc": "Chinese- or Japanese-language project; see the repo README.",
+  "lang": "toml",
+  "snippet": "[mcp_servers.alphasift]\ncommand = \"uvx\"\nargs = [\"--from\", \"git+https://github.com/ZhuLinsen/alphasift\", \"alphasift\"]"
+ },
+ {
+  "name": "borsa-mcp",
+  "link": "https://github.com/saidsurucu/borsa-mcp",
+  "desc": "MCP Server for Turkish & American Stock Exchange and Fund Data",
+  "lang": "toml",
+  "snippet": "[mcp_servers.borsa_mcp]\ncommand = \"uvx\"\nargs = [\"--from\", \"git+https://github.com/saidsurucu/borsa-mcp\", \"borsa-mcp\"]"
+ },
+ {
+  "name": "rustunnel",
+  "link": "https://github.com/joaoh82/rustunnel",
+  "desc": "Self-hosted, secure tunnel server in Rust. Expose local HTTP/HTTPS/TCP/UDP services to the public internet via TLS-encr…",
+  "lang": "toml",
+  "snippet": "[mcp_servers.rustunnel]\n# build per README, then:\ncommand = \"/path/to/rustunnel\""
+ },
+ {
+  "name": "kalshi-ai-trading-bot",
+  "link": "https://github.com/ryanfrigo/kalshi-ai-trading-bot",
+  "desc": "The honest edge layer for Kalshi prediction markets - an agent-native toolkit (CLI, MCP server, Claude skill) that meas…",
+  "lang": "toml",
+  "snippet": "[mcp_servers.kalshi_ai_trading_bot]\ncommand = \"uvx\"\nargs = [\"--from\", \"git+https://github.com/ryanfrigo/kalshi-ai-trading-bot\", \"kalshi-ai-trading-bot\"]"
+ },
+ {
+  "name": "zeus-options-terminal",
+  "link": "https://github.com/jackson-cmd/zeus-options-terminal",
+  "desc": "Self-hosted, all-in-one options trading terminal: live positions & Greeks, P/L and risk, exit alerts, paper trading, st…",
+  "lang": "toml",
+  "snippet": "[mcp_servers.zeus_options_terminal]\ncommand = \"uvx\"\nargs = [\"--from\", \"git+https://github.com/jackson-cmd/zeus-options-terminal\", \"zeus-options-terminal\"]"
+ },
+ {
+  "name": "Get-Started-with-Web3",
+  "link": "https://github.com/beihaili/Get-Started-with-Web3",
+  "desc": "Open-source bilingual AI-native Web3 curriculum: wallets, Bitcoin, Ethereum, DeFi, L2, DAO, smart accounts, llms.txt an…",
+  "lang": "toml",
+  "snippet": "[mcp_servers.Get_Started_with_Web3]\ncommand = \"npx\"\nargs = [\"-y\", \"github:beihaili/Get-Started-with-Web3\"]"
+ },
+ {
+  "name": "oracle3-prediction-market-agent",
+  "link": "https://github.com/YichengYang-Ethan/oracle3-prediction-market-agent",
+  "desc": "Oracle3: open-source trading engine and MCP server for prediction markets. Finds fee-adjusted no-arbitrage violations a…",
+  "lang": "toml",
+  "snippet": "[mcp_servers.oracle3_prediction_market_agent]\ncommand = \"uvx\"\nargs = [\"--from\", \"git+https://github.com/YichengYang-Ethan/oracle3-prediction-market-agent\", \"oracle3-prediction-market-agent\"]"
+ },
+ {
+  "name": "risk-aware-trading-agents",
+  "link": "https://github.com/jackson-cmd/risk-aware-trading-agents",
+  "desc": "AI trading agents for US stocks with news backtesting that can't see the future: a public LLM trading agent leaderboard…",
+  "lang": "toml",
+  "snippet": "[mcp_servers.risk_aware_trading_agents]\ncommand = \"uvx\"\nargs = [\"--from\", \"git+https://github.com/jackson-cmd/risk-aware-trading-agents\", \"risk-aware-trading-agents\"]"
+ },
+ {
+  "name": "agent-trade-kit",
+  "link": "https://github.com/okx/agent-trade-kit",
+  "desc": "OKX trading MCP server — connect AI agents to spot, swap, futures, options & grid bots via the Model Context Protocol.",
+  "lang": "toml",
+  "snippet": "[mcp_servers.agent_trade_kit]\ncommand = \"npx\"\nargs = [\"-y\", \"github:okx/agent-trade-kit\"]"
+ }
+]

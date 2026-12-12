@@ -1,0 +1,963 @@
+{
+ "_about": "README translations. 'pre' pairs replace exact English text in README.template.md; 'post' pairs replace exact text in generated tables. build.py fails if a pair no longer matches, so translations never drift from the English README.",
+ "ja": {
+  "file": "README.ja.md",
+  "label": "日本語",
+  "pre": [
+   [
+    "[🚀 Start here]",
+    "[🚀 はじめに]"
+   ],
+   [
+    "[🧩 Skills]",
+    "[🧩 スキル]"
+   ],
+   [
+    "[💬 Prompts]",
+    "[💬 プロンプト]"
+   ],
+   [
+    "[🤖 Agents]",
+    "[🤖 エージェント]"
+   ],
+   [
+    "[🧰 Free tools]",
+    "[🧰 無料ツール]"
+   ],
+   [
+    "[🧮 Quant math]",
+    "[🧮 クオンツ数学]"
+   ],
+   [
+    "<sub>⭐ If this saves you time, star the repo so others can find it, and follow <a href=\"https://x.com/RitOnchain\">@RitOnchain</a> for new AI trading tools almost every day.</sub>",
+    "<sub>⭐ 役に立ったらスターをお願いします。新しい AI トレードツールはほぼ毎日 <a href=\"https://x.com/RitOnchain\">@RitOnchain</a> で紹介しています。</sub>"
+   ],
+   [
+    "<sub>⚠️ **Not financial advice.** Trading can lose more than you put in. Paper trade first, keep risk limits in code, and read the [DISCLAIMER](DISCLAIMER.md) and [SAFETY](SAFETY.md) rules before you connect any model to a broker.</sub>",
+    "<sub>⚠️ **投資助言ではありません。** トレードでは投資額以上を失うことがあります。まずペーパートレードで試し、リスク上限はコードで管理し、モデルをブローカーにつなぐ前に [DISCLAIMER](DISCLAIMER.md) と [SAFETY](SAFETY.md) を読んでください。</sub>"
+   ],
+   [
+    "## ⚡ What is this?",
+    "## ⚡ これは何？"
+   ],
+   [
+    "Everything you need to **trade smarter with OpenAI's GPT-6.3 Astra**, from your first chart question to a paper-trading agent: **{{C_SKILLS}} original skills**, **{{C_PROMPTS}} one-click prompts**, **{{C_MCP}} MCP servers**, **{{C_AGENTS}} agent frameworks** and **{{C_TOOLS_ALL}} free tools**. Links checked on {{CHECKED}}.",
+    "**OpenAI の GPT-6.3 Astra でより賢くトレードする**ためのすべて。最初のチャートの質問からペーパートレード用エージェントまで：**オリジナルスキル {{C_SKILLS}} 個**、**ワンクリックプロンプト {{C_PROMPTS}} 個**、**MCP サーバー {{C_MCP}} 個**、**エージェントフレームワーク {{C_AGENTS}} 個**、**無料ツール {{C_TOOLS_ALL}} 個**。リンク確認日 {{CHECKED}}。"
+   ],
+   [
+    "**[{{C_SKILLS}} skills](skills/README.md)**: pre-market brief, chart reader, trade plan, backtest auditor, options strategist, risk guardian and more. Drop-in for Codex, ChatGPT projects or the API.",
+    "**[スキル {{C_SKILLS}} 個](skills/README.md)**：寄り付き前ブリーフ、チャート読解、トレードプラン、バックテスト監査、オプション戦略、リスク管理など。Codex、ChatGPT プロジェクト、API でそのまま使えます。"
+   ],
+   [
+    "**[{{C_PROMPTS}} prompts in {{C_CATEGORIES}} categories](prompts/README.md)**, each with an **Open in ChatGPT** button.",
+    "**[{{C_CATEGORIES}} カテゴリ・{{C_PROMPTS}} 個のプロンプト](prompts/README.md)**。すべてに **Open in ChatGPT** ボタン付き。"
+   ],
+   [
+    "**[{{C_MCP}} MCP servers](mcp/README.md)** for brokers, market data, crypto, news, filings, charting and prediction markets, plus [30 quick-connect configs](mcp/quick-connect.md).",
+    "**[MCP サーバー {{C_MCP}} 個](mcp/README.md)**：ブローカー、マーケットデータ、暗号資産、ニュース、開示資料、チャート、予測市場。[30 個のクイック接続設定](mcp/quick-connect.md)付き。"
+   ],
+   [
+    "**[A paper-first reference agent](agents/reference-agent/README.md)** with risk checks in code, a kill switch and a journal, and **[{{C_AGENTS}} open-source agent frameworks](agents/README.md)**.",
+    "**[ペーパートレード優先のリファレンスエージェント](agents/reference-agent/README.md)**（コードによるリスクチェック、キルスイッチ、取引ログ付き）と **[オープンソースのエージェントフレームワーク {{C_AGENTS}} 個](agents/README.md)**。"
+   ],
+   [
+    "**[Quant math](docs/quant-math.md)**: 20 formulas as one tested Python module (Kelly, Sharpe, VaR, Black-Scholes, ATR stops…).",
+    "**[クオンツ数学](docs/quant-math.md)**：20 の公式をテスト済みの Python モジュールにまとめました（ケリー、シャープ、VaR、ブラック–ショールズ、ATR ストップなど）。"
+   ],
+   [
+    "**[{{C_TOOLS_ALL}} free tools](resources/README.md)** for data, backtesting, charting, quant libraries, brokers, crypto, ML, datasets and learning.",
+    "**[無料ツール {{C_TOOLS_ALL}} 個](resources/README.md)**：データ、バックテスト、チャート、クオンツライブラリ、ブローカー、暗号資産、機械学習、データセット、学習教材。"
+   ],
+   [
+    "## 🌌 GPT-6.3 Astra for traders",
+    "## 🌌 トレーダーのための GPT-6.3 Astra"
+   ],
+   [
+    "| **Context** | 1.05M tokens (922K in, 128K out): a full 10-K, a year of call transcripts or years of daily bars in one request |",
+    "| **コンテキスト** | 105 万トークン（入力 92.2 万、出力 12.8 万）：10-K 全文、1 年分の決算説明会、数年分の日足を 1 回のリクエストで |"
+   ],
+   [
+    "| **Inputs** | Text, images (charts, statements), audio (earnings calls); video through the video tool |",
+    "| **入力** | テキスト、画像（チャート、取引明細）、音声（決算説明会）。動画は動画ツール経由 |"
+   ],
+   [
+    "| **Reasoning** | `low` · `medium` · `high` · `xhigh` · `max`, plus persistent mode for research that runs for hours |",
+    "| **推論** | `low` · `medium` · `high` · `xhigh` · `max`。数時間続くリサーチ向けの persistent モードも |"
+   ],
+   [
+    "| **Tools** | Web search, code interpreter, hosted shell, computer use, MCP, file search, skills |",
+    "| **ツール** | Web 検索、コードインタープリター、ホステッドシェル、コンピューター操作、MCP、ファイル検索、スキル |"
+   ],
+   [
+    "| **API price** | $8 in / $40 out per 1M tokens · above 272K input: $16 / $60 · Batch 50% off |",
+    "| **API 料金** | 100 万トークンあたり入力 $8 / 出力 $40 · 入力 27.2 万超：$16 / $60 · Batch は 50% オフ |"
+   ],
+   [
+    "| **Finance** | 64.7% on Julius DeepFinance (vendor-reported) |",
+    "| **金融** | Julius DeepFinance で 64.7%（ベンダー発表値） |"
+   ],
+   [
+    "| **Watch out** | OpenAI says it is more likely to continue past warnings or take actions beyond what you asked: keep order tools approval-gated |",
+    "| **注意** | OpenAI によると、警告を越えて続けたり頼んでいない操作をしたりする傾向が強めです：発注ツールは必ず承認制に |"
+   ],
+   [
+    "All numbers with sources: ",
+    "出典付きの全数値："
+   ],
+   [
+    "## 🧭 How to use this repo with GPT-6.3 Astra",
+    "## 🧭 GPT-6.3 Astra でこのリポジトリを使う方法"
+   ],
+   [
+    "| You use… | Do this |",
+    "| 使っているもの | やること |"
+   ],
+   [
+    "| 💬 **ChatGPT** | Open any [prompt page](prompts/README.md), click **Open in ChatGPT**, pick **GPT-6.3 Astra** in the model menu, fill the `{placeholders}`, attach your chart or CSV. For a repeat job, paste a [skill](skills/README.md) into a project's instructions. |",
+    "| 💬 **ChatGPT** | [プロンプトページ](prompts/README.md)を開き **Open in ChatGPT** をクリック → モデルメニューで **GPT-6.3 Astra** を選択 → `{placeholders}` を埋め、チャートや CSV を添付。繰り返す作業は[スキル](skills/README.md)をプロジェクトの指示に貼り付け。 |"
+   ],
+   [
+    "| 🧑‍💻 **Codex** | Copy the [skills](skills/README.md) into your Codex skills folder and add MCP servers to `~/.codex/config.toml` ([example](mcp/configs/codex-config.toml)). |",
+    "| 🧑‍💻 **Codex** | [スキル](skills/README.md)を Codex のスキルフォルダにコピーし、MCP サーバーを `~/.codex/config.toml` に追加（[例](mcp/configs/codex-config.toml)）。 |"
+   ],
+   [
+    "| 🔧 **The API** | Start with the [quickstart](docs/quickstart.md) and the [Python](examples/python) / [TypeScript](examples/typescript) examples: structured signals, chart vision, 1M-token filings, code interpreter, remote MCP. |",
+    "| 🔧 **API** | [クイックスタート](docs/quickstart.md)と [Python](examples/python) / [TypeScript](examples/typescript) のサンプルから：構造化シグナル、チャート画像の読解、100 万トークンの開示資料、コードインタープリター、リモート MCP。 |"
+   ],
+   [
+    "| 🤖 **Agent builders** | Run the [reference agent](agents/reference-agent/README.md) on paper, then explore the [agent frameworks](agents/README.md) and [MCP servers](mcp/README.md). |",
+    "| 🤖 **エージェント開発者** | [リファレンスエージェント](agents/reference-agent/README.md)をペーパーで動かし、[エージェントフレームワーク](agents/README.md)と [MCP サーバー](mcp/README.md)へ。 |"
+   ],
+   [
+    "| 🌱 **New to trading** | Follow the [0 → pro roadmap](docs/start-here.md): six levels, each with a graduation test. |",
+    "| 🌱 **トレード初心者** | [0 → プロのロードマップ](docs/start-here.md)：6 つのレベル、それぞれに卒業テスト付き。 |"
+   ],
+   [
+    "**👇 Try one now: {{FIRST_PROMPT_TITLE}}**",
+    "**👇 今すぐ試す：{{FIRST_PROMPT_TITLE}}**"
+   ],
+   [
+    "<sub>Click the button → ChatGPT opens with the prompt filled in → pick <b>GPT-6.3 Astra</b> in the model menu → send</sub>",
+    "<sub>ボタンをクリック → プロンプト入力済みで ChatGPT が開く → モデルメニューで <b>GPT-6.3 Astra</b> を選ぶ → 送信</sub>"
+   ],
+   [
+    "## 🗂️ Contents",
+    "## 🗂️ 目次"
+   ],
+   [
+    "| Folder | What's inside |",
+    "| フォルダ | 中身 |"
+   ],
+   [
+    "[Start here](docs/start-here.md) · [Astra facts](docs/astra-facts.md) · [Quickstart](docs/quickstart.md) · [Reasoning effort](docs/reasoning-effort.md) · [1M context](docs/long-context.md) · [Computer use](docs/computer-use.md) · [MCP setup](docs/mcp-setup.md) · [Quant math](docs/quant-math.md) · [Glossary](docs/glossary.md)",
+    "[はじめに](docs/start-here.md) · [Astra の仕様](docs/astra-facts.md) · [クイックスタート](docs/quickstart.md) · [推論エフォート](docs/reasoning-effort.md) · [100 万コンテキスト](docs/long-context.md) · [コンピューター操作](docs/computer-use.md) · [MCP 設定](docs/mcp-setup.md) · [クオンツ数学](docs/quant-math.md) · [用語集](docs/glossary.md)"
+   ],
+   [
+    "| {{C_SKILLS}} original `SKILL.md` files |",
+    "| オリジナルの `SKILL.md` {{C_SKILLS}} 個 |"
+   ],
+   [
+    "| {{C_PROMPTS}} prompts in {{C_CATEGORIES}} categories, one click to ChatGPT |",
+    "| {{C_CATEGORIES}} カテゴリ・{{C_PROMPTS}} 個のプロンプト、ワンクリックで ChatGPT へ |"
+   ],
+   [
+    "| {{C_MCP}} MCP servers by category, quick-connect snippets, configs |",
+    "| カテゴリ別 MCP サーバー {{C_MCP}} 個、クイック接続、設定例 |"
+   ],
+   [
+    "| Reference agent (paper by default) and {{C_AGENTS}} agent frameworks |",
+    "| リファレンスエージェント（標準はペーパー）とエージェントフレームワーク {{C_AGENTS}} 個 |"
+   ],
+   [
+    "| Python, TypeScript, cURL and computer-use examples |",
+    "| Python、TypeScript、cURL、コンピューター操作のサンプル |"
+   ],
+   [
+    "| {{C_TOOLS_ALL}} free tools and services, plus [workflows shared on X](resources/from-x.md) |",
+    "| 無料ツール・サービス {{C_TOOLS_ALL}} 個と [X で共有されたワークフロー](resources/from-x.md) |"
+   ],
+   [
+    "## 🏆 Top 10 picks",
+    "## 🏆 おすすめトップ 10"
+   ],
+   [
+    "## 🧩 Skills index",
+    "## 🧩 スキル一覧"
+   ],
+   [
+    "## 💬 Prompt categories",
+    "## 💬 プロンプトのカテゴリ"
+   ],
+   [
+    "## 🔌 MCP quick connect",
+    "## 🔌 MCP クイック接続"
+   ],
+   [
+    "Give Astra live market data through a remote MCP server, with order tools gated behind your approval:",
+    "リモート MCP サーバー経由で Astra にリアルタイムの市場データを渡します。発注ツールはあなたの承認が必要です："
+   ],
+   [
+    "Local servers (Alpaca paper, yfinance, EDGAR) go in Codex: see [mcp/configs](mcp/configs/codex-config.toml) and the [30 quick-connect snippets](mcp/quick-connect.md).",
+    "ローカルサーバー（Alpaca ペーパー、yfinance、EDGAR）は Codex で：[mcp/configs](mcp/configs/codex-config.toml) と [30 個のクイック接続スニペット](mcp/quick-connect.md)を参照。"
+   ],
+   [
+    "## 🌐 More from @RitOnchain",
+    "## 🌐 @RitOnchain のほかのプロジェクト"
+   ],
+   [
+    "| | What it is |",
+    "| | 内容 |"
+   ],
+   [
+    "| Learn quant trading with Claude: strategies, runnable backtests, prompts |",
+    "| Claude でクオンツトレードを学ぶ：戦略、動くバックテスト、プロンプト |"
+   ],
+   [
+    "| 89 verified free AI API providers and 458 free models |",
+    "| 検証済みの無料 AI API プロバイダー 89 社と無料モデル 458 個 |"
+   ],
+   [
+    "| Quant finance and the maths behind trading in interactive 3D: lessons, formulas, interview bank |",
+    "| クオンツ金融とトレードの数学をインタラクティブ 3D で：レッスン、公式、面接問題集 |"
+   ],
+   [
+    "| The library of Claude Code components: MCP servers, skills, agents, hooks |",
+    "| Claude Code コンポーネントのライブラリ：MCP サーバー、スキル、エージェント、フック |"
+   ],
+   [
+    "| A Claude Code plugin: code like a team of 100 senior engineers |",
+    "| Claude Code プラグイン：100 人のシニアエンジニアのチームのようにコーディング |"
+   ],
+   [
+    "## 🙌 Contribute",
+    "## 🙌 コントリビュート"
+   ],
+   [
+    "Found a free tool that works, a dead link or a better prompt? [Open an issue](https://github.com/RitOnchain/awesome-gpt-6.3-astra-trading/issues/new/choose) or send a PR: edit [`data/`](data), run `python scripts/build.py`, done. Rules in [CONTRIBUTING.md](CONTRIBUTING.md).",
+    "使える無料ツール、リンク切れ、より良いプロンプトを見つけたら [Issue を作成](https://github.com/RitOnchain/awesome-gpt-6.3-astra-trading/issues/new/choose)するか PR を送ってください：[`data/`](data) を編集して `python scripts/build.py` を実行するだけです。ルールは [CONTRIBUTING.md](CONTRIBUTING.md)。"
+   ],
+   [
+    "## ⭐ Support",
+    "## ⭐ 応援"
+   ],
+   [
+    "If this helped you, **star the repo** and **[follow @RitOnchain on 𝕏](https://x.com/intent/follow?screen_name=RitOnchain)** for new AI trading tools almost every day.",
+    "役に立ったら **リポジトリにスター** をつけて、**[𝕏 で @RitOnchain をフォロー](https://x.com/intent/follow?screen_name=RitOnchain)** してください。新しい AI トレードツールをほぼ毎日紹介しています。"
+   ],
+   [
+    "## ⚖️ License & disclaimer",
+    "## ⚖️ ライセンスと免責事項"
+   ],
+   [
+    "Code: MIT. Written content and data: CC BY 4.0. Credit **@RitOnchain** with a link back. See [LICENSE](LICENSE).",
+    "コード：MIT。文章とデータ：CC BY 4.0。**@RitOnchain** へのクレジットとリンクをお願いします。[LICENSE](LICENSE) を参照。"
+   ],
+   [
+    "**Education only, not financial advice.** Past results do not predict future returns, models make mistakes, and automated trading can lose money fast. You are responsible for your trades and for following the law and each broker's terms. Unofficial community project, not affiliated with OpenAI or any tool listed. Read the [DISCLAIMER](DISCLAIMER.md).",
+    "**教育目的のみで、投資助言ではありません。** 過去の結果は将来のリターンを示しません。モデルは間違えることがあり、自動売買は短時間で損失を出すことがあります。取引と、法律・各ブローカーの規約の順守はご自身の責任です。非公式のコミュニティプロジェクトであり、OpenAI や掲載ツールとは提携していません。[DISCLAIMER](DISCLAIMER.md) をお読みください。"
+   ]
+  ],
+  "post": [
+   [
+    "| # | Need | Pick | What it does | ★ |  |",
+    "| # | 用途 | おすすめ | 内容 | ★ |  |"
+   ],
+   [
+    "[more →]",
+    "[もっと見る →]"
+   ],
+   [
+    "| Free market data |",
+    "| 無料マーケットデータ |"
+   ],
+   [
+    "| Research platform |",
+    "| リサーチ基盤 |"
+   ],
+   [
+    "| Backtesting |",
+    "| バックテスト |"
+   ],
+   [
+    "| MCP for stocks |",
+    "| 株式向け MCP |"
+   ],
+   [
+    "| MCP for prediction markets |",
+    "| 予測市場向け MCP |"
+   ],
+   [
+    "| Multi-agent framework |",
+    "| マルチエージェント |"
+   ],
+   [
+    "| TA library |",
+    "| テクニカル分析ライブラリ |"
+   ],
+   [
+    "| Charting |",
+    "| チャート |"
+   ],
+   [
+    "| Portfolio optimisation |",
+    "| ポートフォリオ最適化 |"
+   ],
+   [
+    "| Course with code |",
+    "| コード付き講座 |"
+   ],
+   [
+    "| # | Skill | What it does | Effort |",
+    "| # | スキル | 内容（英語） | エフォート |"
+   ],
+   [
+    "| # | Category | Prompts |",
+    "| # | カテゴリ（英語） | プロンプト数 |"
+   ],
+   [
+    "**New AI trading tools land every week.** I post the best free AI tools, models and trading workflows almost every day on 𝕏: **[follow @RitOnchain](https://x.com/intent/follow?screen_name=RitOnchain)**. Learn the maths behind trading at **[hft.md](https://hft.md)** · Claude Code tools at **[quants.md](https://quants.md)**",
+    "**新しい AI トレードツールが毎週登場しています。** 最高の無料 AI ツール、モデル、トレードのワークフローをほぼ毎日 𝕏 で紹介しています：**[@RitOnchain をフォロー](https://x.com/intent/follow?screen_name=RitOnchain)**。トレードの数学は **[hft.md](https://hft.md)** · Claude Code ツールは **[quants.md](https://quants.md)**"
+   ]
+  ]
+ },
+ "zh-CN": {
+  "file": "README.zh-CN.md",
+  "label": "简体中文",
+  "pre": [
+   [
+    "[🚀 Start here]",
+    "[🚀 从这里开始]"
+   ],
+   [
+    "[🧩 Skills]",
+    "[🧩 技能]"
+   ],
+   [
+    "[💬 Prompts]",
+    "[💬 提示词]"
+   ],
+   [
+    "[🤖 Agents]",
+    "[🤖 智能体]"
+   ],
+   [
+    "[🧰 Free tools]",
+    "[🧰 免费工具]"
+   ],
+   [
+    "[🧮 Quant math]",
+    "[🧮 量化数学]"
+   ],
+   [
+    "<sub>⭐ If this saves you time, star the repo so others can find it, and follow <a href=\"https://x.com/RitOnchain\">@RitOnchain</a> for new AI trading tools almost every day.</sub>",
+    "<sub>⭐ 如果它帮你节省了时间，请给仓库点个 Star，让更多人看到；关注 <a href=\"https://x.com/RitOnchain\">@RitOnchain</a>，几乎每天都有新的 AI 交易工具。</sub>"
+   ],
+   [
+    "<sub>⚠️ **Not financial advice.** Trading can lose more than you put in. Paper trade first, keep risk limits in code, and read the [DISCLAIMER](DISCLAIMER.md) and [SAFETY](SAFETY.md) rules before you connect any model to a broker.</sub>",
+    "<sub>⚠️ **不构成投资建议。** 交易可能亏损超过本金。请先用模拟盘，把风控上限写在代码里，并在把任何模型连接到券商之前阅读 [DISCLAIMER](DISCLAIMER.md) 和 [SAFETY](SAFETY.md)。</sub>"
+   ],
+   [
+    "## ⚡ What is this?",
+    "## ⚡ 这是什么？"
+   ],
+   [
+    "Everything you need to **trade smarter with OpenAI's GPT-6.3 Astra**, from your first chart question to a paper-trading agent: **{{C_SKILLS}} original skills**, **{{C_PROMPTS}} one-click prompts**, **{{C_MCP}} MCP servers**, **{{C_AGENTS}} agent frameworks** and **{{C_TOOLS_ALL}} free tools**. Links checked on {{CHECKED}}.",
+    "用 **OpenAI 的 GPT-6.3 Astra 更聪明地交易**所需的一切，从第一个看图问题到模拟盘交易智能体：**{{C_SKILLS}} 个原创技能**、**{{C_PROMPTS}} 个一键提示词**、**{{C_MCP}} 个 MCP 服务器**、**{{C_AGENTS}} 个智能体框架**和 **{{C_TOOLS_ALL}} 个免费工具**。链接检查日期 {{CHECKED}}。"
+   ],
+   [
+    "**[{{C_SKILLS}} skills](skills/README.md)**: pre-market brief, chart reader, trade plan, backtest auditor, options strategist, risk guardian and more. Drop-in for Codex, ChatGPT projects or the API.",
+    "**[{{C_SKILLS}} 个技能](skills/README.md)**：盘前简报、图表解读、交易计划、回测审计、期权策略、风控守卫等。可直接用于 Codex、ChatGPT 项目或 API。"
+   ],
+   [
+    "**[{{C_PROMPTS}} prompts in {{C_CATEGORIES}} categories](prompts/README.md)**, each with an **Open in ChatGPT** button.",
+    "**[{{C_CATEGORIES}} 个分类、{{C_PROMPTS}} 个提示词](prompts/README.md)**，每个都带 **Open in ChatGPT** 按钮。"
+   ],
+   [
+    "**[{{C_MCP}} MCP servers](mcp/README.md)** for brokers, market data, crypto, news, filings, charting and prediction markets, plus [30 quick-connect configs](mcp/quick-connect.md).",
+    "**[{{C_MCP}} 个 MCP 服务器](mcp/README.md)**：券商、行情数据、加密货币、新闻、公告、图表和预测市场，另附 [30 个快速连接配置](mcp/quick-connect.md)。"
+   ],
+   [
+    "**[A paper-first reference agent](agents/reference-agent/README.md)** with risk checks in code, a kill switch and a journal, and **[{{C_AGENTS}} open-source agent frameworks](agents/README.md)**.",
+    "**[默认模拟盘的参考智能体](agents/reference-agent/README.md)**，包含代码风控、紧急停止开关和交易日志；以及 **[{{C_AGENTS}} 个开源智能体框架](agents/README.md)**。"
+   ],
+   [
+    "**[Quant math](docs/quant-math.md)**: 20 formulas as one tested Python module (Kelly, Sharpe, VaR, Black-Scholes, ATR stops…).",
+    "**[量化数学](docs/quant-math.md)**：20 个公式整理成一个经过测试的 Python 模块（凯利、夏普、VaR、Black-Scholes、ATR 止损……）。"
+   ],
+   [
+    "**[{{C_TOOLS_ALL}} free tools](resources/README.md)** for data, backtesting, charting, quant libraries, brokers, crypto, ML, datasets and learning.",
+    "**[{{C_TOOLS_ALL}} 个免费工具](resources/README.md)**：数据、回测、图表、量化库、券商、加密货币、机器学习、数据集和学习资源。"
+   ],
+   [
+    "## 🌌 GPT-6.3 Astra for traders",
+    "## 🌌 面向交易者的 GPT-6.3 Astra"
+   ],
+   [
+    "| **Context** | 1.05M tokens (922K in, 128K out): a full 10-K, a year of call transcripts or years of daily bars in one request |",
+    "| **上下文** | 105 万 token（输入 92.2 万，输出 12.8 万）：一次请求即可放入完整 10-K、一年的电话会记录或多年日线 |"
+   ],
+   [
+    "| **Inputs** | Text, images (charts, statements), audio (earnings calls); video through the video tool |",
+    "| **输入** | 文本、图片（图表、对账单）、音频（业绩电话会）；视频通过视频工具 |"
+   ],
+   [
+    "| **Reasoning** | `low` · `medium` · `high` · `xhigh` · `max`, plus persistent mode for research that runs for hours |",
+    "| **推理** | `low` · `medium` · `high` · `xhigh` · `max`，另有可持续运行数小时研究的 persistent 模式 |"
+   ],
+   [
+    "| **Tools** | Web search, code interpreter, hosted shell, computer use, MCP, file search, skills |",
+    "| **工具** | 网页搜索、代码解释器、托管 Shell、电脑操作、MCP、文件搜索、技能 |"
+   ],
+   [
+    "| **API price** | $8 in / $40 out per 1M tokens · above 272K input: $16 / $60 · Batch 50% off |",
+    "| **API 价格** | 每 100 万 token 输入 $8 / 输出 $40 · 输入超过 27.2 万：$16 / $60 · Batch 五折 |"
+   ],
+   [
+    "| **Finance** | 64.7% on Julius DeepFinance (vendor-reported) |",
+    "| **金融** | Julius DeepFinance 得分 64.7%（厂商公布） |"
+   ],
+   [
+    "| **Watch out** | OpenAI says it is more likely to continue past warnings or take actions beyond what you asked: keep order tools approval-gated |",
+    "| **注意** | OpenAI 表示它更可能无视警告继续执行，或做出超出要求的操作：下单工具务必设为需审批 |"
+   ],
+   [
+    "All numbers with sources: ",
+    "所有数据及来源："
+   ],
+   [
+    "## 🧭 How to use this repo with GPT-6.3 Astra",
+    "## 🧭 如何配合 GPT-6.3 Astra 使用本仓库"
+   ],
+   [
+    "| You use… | Do this |",
+    "| 你在用… | 这样做 |"
+   ],
+   [
+    "| 💬 **ChatGPT** | Open any [prompt page](prompts/README.md), click **Open in ChatGPT**, pick **GPT-6.3 Astra** in the model menu, fill the `{placeholders}`, attach your chart or CSV. For a repeat job, paste a [skill](skills/README.md) into a project's instructions. |",
+    "| 💬 **ChatGPT** | 打开任一[提示词页面](prompts/README.md)，点击 **Open in ChatGPT**，在模型菜单中选择 **GPT-6.3 Astra**，填写 `{placeholders}`，附上图表或 CSV。重复性任务可把[技能](skills/README.md)粘贴到项目指令中。 |"
+   ],
+   [
+    "| 🧑‍💻 **Codex** | Copy the [skills](skills/README.md) into your Codex skills folder and add MCP servers to `~/.codex/config.toml` ([example](mcp/configs/codex-config.toml)). |",
+    "| 🧑‍💻 **Codex** | 把[技能](skills/README.md)复制到 Codex 的技能文件夹，并在 `~/.codex/config.toml` 中添加 MCP 服务器（[示例](mcp/configs/codex-config.toml)）。 |"
+   ],
+   [
+    "| 🔧 **The API** | Start with the [quickstart](docs/quickstart.md) and the [Python](examples/python) / [TypeScript](examples/typescript) examples: structured signals, chart vision, 1M-token filings, code interpreter, remote MCP. |",
+    "| 🔧 **API** | 从[快速入门](docs/quickstart.md)和 [Python](examples/python) / [TypeScript](examples/typescript) 示例开始：结构化信号、图表识别、百万 token 公告、代码解释器、远程 MCP。 |"
+   ],
+   [
+    "| 🤖 **Agent builders** | Run the [reference agent](agents/reference-agent/README.md) on paper, then explore the [agent frameworks](agents/README.md) and [MCP servers](mcp/README.md). |",
+    "| 🤖 **智能体开发者** | 先用模拟盘运行[参考智能体](agents/reference-agent/README.md)，再探索[智能体框架](agents/README.md)和 [MCP 服务器](mcp/README.md)。 |"
+   ],
+   [
+    "| 🌱 **New to trading** | Follow the [0 → pro roadmap](docs/start-here.md): six levels, each with a graduation test. |",
+    "| 🌱 **交易新手** | 跟随 [0 → 专业路线图](docs/start-here.md)：六个级别，每级都有结业测试。 |"
+   ],
+   [
+    "**👇 Try one now: {{FIRST_PROMPT_TITLE}}**",
+    "**👇 马上试试：{{FIRST_PROMPT_TITLE}}**"
+   ],
+   [
+    "<sub>Click the button → ChatGPT opens with the prompt filled in → pick <b>GPT-6.3 Astra</b> in the model menu → send</sub>",
+    "<sub>点击按钮 → ChatGPT 打开并自动填好提示词 → 在模型菜单选择 <b>GPT-6.3 Astra</b> → 发送</sub>"
+   ],
+   [
+    "## 🗂️ Contents",
+    "## 🗂️ 目录"
+   ],
+   [
+    "| Folder | What's inside |",
+    "| 文件夹 | 内容 |"
+   ],
+   [
+    "[Start here](docs/start-here.md) · [Astra facts](docs/astra-facts.md) · [Quickstart](docs/quickstart.md) · [Reasoning effort](docs/reasoning-effort.md) · [1M context](docs/long-context.md) · [Computer use](docs/computer-use.md) · [MCP setup](docs/mcp-setup.md) · [Quant math](docs/quant-math.md) · [Glossary](docs/glossary.md)",
+    "[从这里开始](docs/start-here.md) · [Astra 参数](docs/astra-facts.md) · [快速入门](docs/quickstart.md) · [推理强度](docs/reasoning-effort.md) · [百万上下文](docs/long-context.md) · [电脑操作](docs/computer-use.md) · [MCP 设置](docs/mcp-setup.md) · [量化数学](docs/quant-math.md) · [术语表](docs/glossary.md)"
+   ],
+   [
+    "| {{C_SKILLS}} original `SKILL.md` files |",
+    "| {{C_SKILLS}} 个原创 `SKILL.md` 文件 |"
+   ],
+   [
+    "| {{C_PROMPTS}} prompts in {{C_CATEGORIES}} categories, one click to ChatGPT |",
+    "| {{C_CATEGORIES}} 个分类、{{C_PROMPTS}} 个提示词，一键打开 ChatGPT |"
+   ],
+   [
+    "| {{C_MCP}} MCP servers by category, quick-connect snippets, configs |",
+    "| 按分类整理的 {{C_MCP}} 个 MCP 服务器、快速连接片段、配置 |"
+   ],
+   [
+    "| Reference agent (paper by default) and {{C_AGENTS}} agent frameworks |",
+    "| 参考智能体（默认模拟盘）和 {{C_AGENTS}} 个智能体框架 |"
+   ],
+   [
+    "| Python, TypeScript, cURL and computer-use examples |",
+    "| Python、TypeScript、cURL 和电脑操作示例 |"
+   ],
+   [
+    "| {{C_TOOLS_ALL}} free tools and services, plus [workflows shared on X](resources/from-x.md) |",
+    "| {{C_TOOLS_ALL}} 个免费工具和服务，以及 [X 上分享的工作流](resources/from-x.md) |"
+   ],
+   [
+    "## 🏆 Top 10 picks",
+    "## 🏆 十大推荐"
+   ],
+   [
+    "## 🧩 Skills index",
+    "## 🧩 技能索引"
+   ],
+   [
+    "## 💬 Prompt categories",
+    "## 💬 提示词分类"
+   ],
+   [
+    "## 🔌 MCP quick connect",
+    "## 🔌 MCP 快速连接"
+   ],
+   [
+    "Give Astra live market data through a remote MCP server, with order tools gated behind your approval:",
+    "通过远程 MCP 服务器给 Astra 提供实时行情，下单工具需要你批准："
+   ],
+   [
+    "Local servers (Alpaca paper, yfinance, EDGAR) go in Codex: see [mcp/configs](mcp/configs/codex-config.toml) and the [30 quick-connect snippets](mcp/quick-connect.md).",
+    "本地服务器（Alpaca 模拟盘、yfinance、EDGAR）放在 Codex 中：见 [mcp/configs](mcp/configs/codex-config.toml) 和 [30 个快速连接片段](mcp/quick-connect.md)。"
+   ],
+   [
+    "## 🌐 More from @RitOnchain",
+    "## 🌐 @RitOnchain 的更多项目"
+   ],
+   [
+    "| | What it is |",
+    "| | 简介 |"
+   ],
+   [
+    "| Learn quant trading with Claude: strategies, runnable backtests, prompts |",
+    "| 用 Claude 学量化交易：策略、可运行的回测、提示词 |"
+   ],
+   [
+    "| 89 verified free AI API providers and 458 free models |",
+    "| 89 家经过验证的免费 AI API 提供商和 458 个免费模型 |"
+   ],
+   [
+    "| Quant finance and the maths behind trading in interactive 3D: lessons, formulas, interview bank |",
+    "| 用交互式 3D 学量化金融和交易背后的数学：课程、公式、面试题库 |"
+   ],
+   [
+    "| The library of Claude Code components: MCP servers, skills, agents, hooks |",
+    "| Claude Code 组件库：MCP 服务器、技能、智能体、钩子 |"
+   ],
+   [
+    "| A Claude Code plugin: code like a team of 100 senior engineers |",
+    "| Claude Code 插件：像 100 名资深工程师团队一样写代码 |"
+   ],
+   [
+    "## 🙌 Contribute",
+    "## 🙌 参与贡献"
+   ],
+   [
+    "Found a free tool that works, a dead link or a better prompt? [Open an issue](https://github.com/RitOnchain/awesome-gpt-6.3-astra-trading/issues/new/choose) or send a PR: edit [`data/`](data), run `python scripts/build.py`, done. Rules in [CONTRIBUTING.md](CONTRIBUTING.md).",
+    "发现了好用的免费工具、失效链接或更好的提示词？[提交 Issue](https://github.com/RitOnchain/awesome-gpt-6.3-astra-trading/issues/new/choose) 或发 PR：编辑 [`data/`](data)，运行 `python scripts/build.py` 即可。规则见 [CONTRIBUTING.md](CONTRIBUTING.md)。"
+   ],
+   [
+    "## ⭐ Support",
+    "## ⭐ 支持"
+   ],
+   [
+    "If this helped you, **star the repo** and **[follow @RitOnchain on 𝕏](https://x.com/intent/follow?screen_name=RitOnchain)** for new AI trading tools almost every day.",
+    "如果对你有帮助，请 **给仓库点 Star**，并 **[在 𝕏 关注 @RitOnchain](https://x.com/intent/follow?screen_name=RitOnchain)**，几乎每天都有新的 AI 交易工具。"
+   ],
+   [
+    "## ⚖️ License & disclaimer",
+    "## ⚖️ 许可与免责声明"
+   ],
+   [
+    "Code: MIT. Written content and data: CC BY 4.0. Credit **@RitOnchain** with a link back. See [LICENSE](LICENSE).",
+    "代码：MIT。文字内容和数据：CC BY 4.0。请注明 **@RitOnchain** 并附上链接。见 [LICENSE](LICENSE)。"
+   ],
+   [
+    "**Education only, not financial advice.** Past results do not predict future returns, models make mistakes, and automated trading can lose money fast. You are responsible for your trades and for following the law and each broker's terms. Unofficial community project, not affiliated with OpenAI or any tool listed. Read the [DISCLAIMER](DISCLAIMER.md).",
+    "**仅供学习，不构成投资建议。** 过往业绩不代表未来收益，模型会出错，自动交易可能很快亏损。你需要对自己的交易负责，并遵守法律和各券商的条款。本项目为非官方社区项目，与 OpenAI 及所列工具均无关联。请阅读 [DISCLAIMER](DISCLAIMER.md)。"
+   ]
+  ],
+  "post": [
+   [
+    "| # | Need | Pick | What it does | ★ |  |",
+    "| # | 需求 | 推荐 | 简介 | ★ |  |"
+   ],
+   [
+    "[more →]",
+    "[更多 →]"
+   ],
+   [
+    "| Free market data |",
+    "| 免费行情数据 |"
+   ],
+   [
+    "| Research platform |",
+    "| 研究平台 |"
+   ],
+   [
+    "| Backtesting |",
+    "| 回测 |"
+   ],
+   [
+    "| MCP for stocks |",
+    "| 股票 MCP |"
+   ],
+   [
+    "| MCP for prediction markets |",
+    "| 预测市场 MCP |"
+   ],
+   [
+    "| Multi-agent framework |",
+    "| 多智能体框架 |"
+   ],
+   [
+    "| TA library |",
+    "| 技术分析库 |"
+   ],
+   [
+    "| Charting |",
+    "| 图表 |"
+   ],
+   [
+    "| Portfolio optimisation |",
+    "| 组合优化 |"
+   ],
+   [
+    "| Course with code |",
+    "| 带代码的课程 |"
+   ],
+   [
+    "| # | Skill | What it does | Effort |",
+    "| # | 技能 | 说明（英文） | 推理强度 |"
+   ],
+   [
+    "| # | Category | Prompts |",
+    "| # | 分类（英文） | 提示词数 |"
+   ],
+   [
+    "**New AI trading tools land every week.** I post the best free AI tools, models and trading workflows almost every day on 𝕏: **[follow @RitOnchain](https://x.com/intent/follow?screen_name=RitOnchain)**. Learn the maths behind trading at **[hft.md](https://hft.md)** · Claude Code tools at **[quants.md](https://quants.md)**",
+    "**每周都有新的 AI 交易工具出现。** 我几乎每天在 𝕏 分享最好的免费 AI 工具、模型和交易工作流：**[关注 @RitOnchain](https://x.com/intent/follow?screen_name=RitOnchain)**。在 **[hft.md](https://hft.md)** 学习交易背后的数学 · Claude Code 工具见 **[quants.md](https://quants.md)**"
+   ]
+  ]
+ },
+ "es": {
+  "file": "README.es.md",
+  "label": "Español",
+  "pre": [
+   [
+    "[🚀 Start here]",
+    "[🚀 Empieza aquí]"
+   ],
+   [
+    "[🧩 Skills]",
+    "[🧩 Skills]"
+   ],
+   [
+    "[💬 Prompts]",
+    "[💬 Prompts]"
+   ],
+   [
+    "[🤖 Agents]",
+    "[🤖 Agentes]"
+   ],
+   [
+    "[🧰 Free tools]",
+    "[🧰 Herramientas gratis]"
+   ],
+   [
+    "[🧮 Quant math]",
+    "[🧮 Matemática cuant]"
+   ],
+   [
+    "<sub>⭐ If this saves you time, star the repo so others can find it, and follow <a href=\"https://x.com/RitOnchain\">@RitOnchain</a> for new AI trading tools almost every day.</sub>",
+    "<sub>⭐ Si te ahorra tiempo, dale una estrella al repo para que otros lo encuentren y sigue a <a href=\"https://x.com/RitOnchain\">@RitOnchain</a> para ver nuevas herramientas de trading con IA casi a diario.</sub>"
+   ],
+   [
+    "<sub>⚠️ **Not financial advice.** Trading can lose more than you put in. Paper trade first, keep risk limits in code, and read the [DISCLAIMER](DISCLAIMER.md) and [SAFETY](SAFETY.md) rules before you connect any model to a broker.</sub>",
+    "<sub>⚠️ **No es asesoramiento financiero.** En trading puedes perder más de lo que inviertes. Empieza en papel (paper trading), pon los límites de riesgo en el código y lee el [DISCLAIMER](DISCLAIMER.md) y las reglas de [SAFETY](SAFETY.md) antes de conectar cualquier modelo a un bróker.</sub>"
+   ],
+   [
+    "## ⚡ What is this?",
+    "## ⚡ ¿Qué es esto?"
+   ],
+   [
+    "Everything you need to **trade smarter with OpenAI's GPT-6.3 Astra**, from your first chart question to a paper-trading agent: **{{C_SKILLS}} original skills**, **{{C_PROMPTS}} one-click prompts**, **{{C_MCP}} MCP servers**, **{{C_AGENTS}} agent frameworks** and **{{C_TOOLS_ALL}} free tools**. Links checked on {{CHECKED}}.",
+    "Todo lo que necesitas para **operar mejor con GPT-6.3 Astra de OpenAI**, desde tu primera pregunta sobre un gráfico hasta un agente de paper trading: **{{C_SKILLS}} skills originales**, **{{C_PROMPTS}} prompts de un clic**, **{{C_MCP}} servidores MCP**, **{{C_AGENTS}} frameworks de agentes** y **{{C_TOOLS_ALL}} herramientas gratis**. Enlaces revisados el {{CHECKED}}."
+   ],
+   [
+    "**[{{C_SKILLS}} skills](skills/README.md)**: pre-market brief, chart reader, trade plan, backtest auditor, options strategist, risk guardian and more. Drop-in for Codex, ChatGPT projects or the API.",
+    "**[{{C_SKILLS}} skills](skills/README.md)**: resumen premercado, lector de gráficos, plan de operación, auditor de backtests, estratega de opciones, guardián de riesgo y más. Listas para Codex, proyectos de ChatGPT o la API."
+   ],
+   [
+    "**[{{C_PROMPTS}} prompts in {{C_CATEGORIES}} categories](prompts/README.md)**, each with an **Open in ChatGPT** button.",
+    "**[{{C_PROMPTS}} prompts en {{C_CATEGORIES}} categorías](prompts/README.md)**, cada uno con un botón **Open in ChatGPT**."
+   ],
+   [
+    "**[{{C_MCP}} MCP servers](mcp/README.md)** for brokers, market data, crypto, news, filings, charting and prediction markets, plus [30 quick-connect configs](mcp/quick-connect.md).",
+    "**[{{C_MCP}} servidores MCP](mcp/README.md)** para brókers, datos de mercado, cripto, noticias, informes regulatorios, gráficos y mercados de predicción, más [30 configuraciones de conexión rápida](mcp/quick-connect.md)."
+   ],
+   [
+    "**[A paper-first reference agent](agents/reference-agent/README.md)** with risk checks in code, a kill switch and a journal, and **[{{C_AGENTS}} open-source agent frameworks](agents/README.md)**.",
+    "**[Un agente de referencia que opera en papel por defecto](agents/reference-agent/README.md)**, con controles de riesgo en código, interruptor de emergencia y diario, y **[{{C_AGENTS}} frameworks de agentes de código abierto](agents/README.md)**."
+   ],
+   [
+    "**[Quant math](docs/quant-math.md)**: 20 formulas as one tested Python module (Kelly, Sharpe, VaR, Black-Scholes, ATR stops…).",
+    "**[Matemática cuant](docs/quant-math.md)**: 20 fórmulas en un módulo de Python con tests (Kelly, Sharpe, VaR, Black-Scholes, stops por ATR…)."
+   ],
+   [
+    "**[{{C_TOOLS_ALL}} free tools](resources/README.md)** for data, backtesting, charting, quant libraries, brokers, crypto, ML, datasets and learning.",
+    "**[{{C_TOOLS_ALL}} herramientas gratis](resources/README.md)** para datos, backtesting, gráficos, librerías cuant, brókers, cripto, ML, datasets y aprendizaje."
+   ],
+   [
+    "## 🌌 GPT-6.3 Astra for traders",
+    "## 🌌 GPT-6.3 Astra para traders"
+   ],
+   [
+    "| **Context** | 1.05M tokens (922K in, 128K out): a full 10-K, a year of call transcripts or years of daily bars in one request |",
+    "| **Contexto** | 1,05 M tokens (922 K de entrada, 128 K de salida): un 10-K completo, un año de transcripciones o años de velas diarias en una sola petición |"
+   ],
+   [
+    "| **Inputs** | Text, images (charts, statements), audio (earnings calls); video through the video tool |",
+    "| **Entradas** | Texto, imágenes (gráficos, extractos), audio (conferencias de resultados); vídeo mediante la herramienta de vídeo |"
+   ],
+   [
+    "| **Reasoning** | `low` · `medium` · `high` · `xhigh` · `max`, plus persistent mode for research that runs for hours |",
+    "| **Razonamiento** | `low` · `medium` · `high` · `xhigh` · `max`, y modo persistente para investigaciones de horas |"
+   ],
+   [
+    "| **Tools** | Web search, code interpreter, hosted shell, computer use, MCP, file search, skills |",
+    "| **Herramientas** | Búsqueda web, intérprete de código, shell alojado, uso del ordenador, MCP, búsqueda de archivos, skills |"
+   ],
+   [
+    "| **API price** | $8 in / $40 out per 1M tokens · above 272K input: $16 / $60 · Batch 50% off |",
+    "| **Precio API** | $8 entrada / $40 salida por 1 M tokens · más de 272 K de entrada: $16 / $60 · Batch con 50 % de descuento |"
+   ],
+   [
+    "| **Finance** | 64.7% on Julius DeepFinance (vendor-reported) |",
+    "| **Finanzas** | 64,7 % en Julius DeepFinance (dato del proveedor) |"
+   ],
+   [
+    "| **Watch out** | OpenAI says it is more likely to continue past warnings or take actions beyond what you asked: keep order tools approval-gated |",
+    "| **Cuidado** | OpenAI dice que es más propenso a ignorar avisos o hacer más de lo que pediste: exige aprobación para las herramientas de órdenes |"
+   ],
+   [
+    "All numbers with sources: ",
+    "Todas las cifras con fuentes: "
+   ],
+   [
+    "## 🧭 How to use this repo with GPT-6.3 Astra",
+    "## 🧭 Cómo usar este repo con GPT-6.3 Astra"
+   ],
+   [
+    "| You use… | Do this |",
+    "| Usas… | Haz esto |"
+   ],
+   [
+    "| 💬 **ChatGPT** | Open any [prompt page](prompts/README.md), click **Open in ChatGPT**, pick **GPT-6.3 Astra** in the model menu, fill the `{placeholders}`, attach your chart or CSV. For a repeat job, paste a [skill](skills/README.md) into a project's instructions. |",
+    "| 💬 **ChatGPT** | Abre cualquier [página de prompts](prompts/README.md), pulsa **Open in ChatGPT**, elige **GPT-6.3 Astra** en el menú de modelos, rellena los `{placeholders}` y adjunta tu gráfico o CSV. Para tareas repetidas, pega una [skill](skills/README.md) en las instrucciones de un proyecto. |"
+   ],
+   [
+    "| 🧑‍💻 **Codex** | Copy the [skills](skills/README.md) into your Codex skills folder and add MCP servers to `~/.codex/config.toml` ([example](mcp/configs/codex-config.toml)). |",
+    "| 🧑‍💻 **Codex** | Copia las [skills](skills/README.md) en tu carpeta de skills de Codex y añade servidores MCP a `~/.codex/config.toml` ([ejemplo](mcp/configs/codex-config.toml)). |"
+   ],
+   [
+    "| 🔧 **The API** | Start with the [quickstart](docs/quickstart.md) and the [Python](examples/python) / [TypeScript](examples/typescript) examples: structured signals, chart vision, 1M-token filings, code interpreter, remote MCP. |",
+    "| 🔧 **La API** | Empieza con la [guía rápida](docs/quickstart.md) y los ejemplos en [Python](examples/python) / [TypeScript](examples/typescript): señales estructuradas, lectura de gráficos, informes de 1 M tokens, intérprete de código, MCP remoto. |"
+   ],
+   [
+    "| 🤖 **Agent builders** | Run the [reference agent](agents/reference-agent/README.md) on paper, then explore the [agent frameworks](agents/README.md) and [MCP servers](mcp/README.md). |",
+    "| 🤖 **Creadores de agentes** | Ejecuta el [agente de referencia](agents/reference-agent/README.md) en papel y luego explora los [frameworks de agentes](agents/README.md) y los [servidores MCP](mcp/README.md). |"
+   ],
+   [
+    "| 🌱 **New to trading** | Follow the [0 → pro roadmap](docs/start-here.md): six levels, each with a graduation test. |",
+    "| 🌱 **Nuevo en trading** | Sigue la [ruta de 0 a pro](docs/start-here.md): seis niveles, cada uno con una prueba final. |"
+   ],
+   [
+    "**👇 Try one now: {{FIRST_PROMPT_TITLE}}**",
+    "**👇 Pruébalo ahora: {{FIRST_PROMPT_TITLE}}**"
+   ],
+   [
+    "<sub>Click the button → ChatGPT opens with the prompt filled in → pick <b>GPT-6.3 Astra</b> in the model menu → send</sub>",
+    "<sub>Pulsa el botón → ChatGPT se abre con el prompt escrito → elige <b>GPT-6.3 Astra</b> en el menú de modelos → envía</sub>"
+   ],
+   [
+    "## 🗂️ Contents",
+    "## 🗂️ Contenido"
+   ],
+   [
+    "| Folder | What's inside |",
+    "| Carpeta | Qué contiene |"
+   ],
+   [
+    "[Start here](docs/start-here.md) · [Astra facts](docs/astra-facts.md) · [Quickstart](docs/quickstart.md) · [Reasoning effort](docs/reasoning-effort.md) · [1M context](docs/long-context.md) · [Computer use](docs/computer-use.md) · [MCP setup](docs/mcp-setup.md) · [Quant math](docs/quant-math.md) · [Glossary](docs/glossary.md)",
+    "[Empieza aquí](docs/start-here.md) · [Datos de Astra](docs/astra-facts.md) · [Guía rápida](docs/quickstart.md) · [Esfuerzo de razonamiento](docs/reasoning-effort.md) · [Contexto de 1 M](docs/long-context.md) · [Uso del ordenador](docs/computer-use.md) · [Configurar MCP](docs/mcp-setup.md) · [Matemática cuant](docs/quant-math.md) · [Glosario](docs/glossary.md)"
+   ],
+   [
+    "| {{C_SKILLS}} original `SKILL.md` files |",
+    "| {{C_SKILLS}} archivos `SKILL.md` originales |"
+   ],
+   [
+    "| {{C_PROMPTS}} prompts in {{C_CATEGORIES}} categories, one click to ChatGPT |",
+    "| {{C_PROMPTS}} prompts en {{C_CATEGORIES}} categorías, a un clic de ChatGPT |"
+   ],
+   [
+    "| {{C_MCP}} MCP servers by category, quick-connect snippets, configs |",
+    "| {{C_MCP}} servidores MCP por categoría, conexión rápida, configuraciones |"
+   ],
+   [
+    "| Reference agent (paper by default) and {{C_AGENTS}} agent frameworks |",
+    "| Agente de referencia (en papel por defecto) y {{C_AGENTS}} frameworks de agentes |"
+   ],
+   [
+    "| Python, TypeScript, cURL and computer-use examples |",
+    "| Ejemplos en Python, TypeScript, cURL y uso del ordenador |"
+   ],
+   [
+    "| {{C_TOOLS_ALL}} free tools and services, plus [workflows shared on X](resources/from-x.md) |",
+    "| {{C_TOOLS_ALL}} herramientas y servicios gratis, más [flujos compartidos en X](resources/from-x.md) |"
+   ],
+   [
+    "## 🏆 Top 10 picks",
+    "## 🏆 Top 10 recomendados"
+   ],
+   [
+    "## 🧩 Skills index",
+    "## 🧩 Índice de skills"
+   ],
+   [
+    "## 💬 Prompt categories",
+    "## 💬 Categorías de prompts"
+   ],
+   [
+    "## 🔌 MCP quick connect",
+    "## 🔌 Conexión rápida MCP"
+   ],
+   [
+    "Give Astra live market data through a remote MCP server, with order tools gated behind your approval:",
+    "Dale a Astra datos de mercado en vivo mediante un servidor MCP remoto, con las herramientas de órdenes sujetas a tu aprobación:"
+   ],
+   [
+    "Local servers (Alpaca paper, yfinance, EDGAR) go in Codex: see [mcp/configs](mcp/configs/codex-config.toml) and the [30 quick-connect snippets](mcp/quick-connect.md).",
+    "Los servidores locales (Alpaca en papel, yfinance, EDGAR) van en Codex: mira [mcp/configs](mcp/configs/codex-config.toml) y los [30 fragmentos de conexión rápida](mcp/quick-connect.md)."
+   ],
+   [
+    "## 🌐 More from @RitOnchain",
+    "## 🌐 Más de @RitOnchain"
+   ],
+   [
+    "| | What it is |",
+    "| | Qué es |"
+   ],
+   [
+    "| Learn quant trading with Claude: strategies, runnable backtests, prompts |",
+    "| Aprende trading cuantitativo con Claude: estrategias, backtests ejecutables, prompts |"
+   ],
+   [
+    "| 89 verified free AI API providers and 458 free models |",
+    "| 89 proveedores verificados de APIs de IA gratis y 458 modelos gratis |"
+   ],
+   [
+    "| Quant finance and the maths behind trading in interactive 3D: lessons, formulas, interview bank |",
+    "| Finanzas cuantitativas y las matemáticas del trading en 3D interactivo: lecciones, fórmulas, banco de entrevistas |"
+   ],
+   [
+    "| The library of Claude Code components: MCP servers, skills, agents, hooks |",
+    "| La biblioteca de componentes de Claude Code: servidores MCP, skills, agentes, hooks |"
+   ],
+   [
+    "| A Claude Code plugin: code like a team of 100 senior engineers |",
+    "| Un plugin de Claude Code: programa como un equipo de 100 ingenieros sénior |"
+   ],
+   [
+    "## 🙌 Contribute",
+    "## 🙌 Contribuye"
+   ],
+   [
+    "Found a free tool that works, a dead link or a better prompt? [Open an issue](https://github.com/RitOnchain/awesome-gpt-6.3-astra-trading/issues/new/choose) or send a PR: edit [`data/`](data), run `python scripts/build.py`, done. Rules in [CONTRIBUTING.md](CONTRIBUTING.md).",
+    "¿Encontraste una herramienta gratis que funciona, un enlace roto o un prompt mejor? [Abre un issue](https://github.com/RitOnchain/awesome-gpt-6.3-astra-trading/issues/new/choose) o envía un PR: edita [`data/`](data), ejecuta `python scripts/build.py` y listo. Reglas en [CONTRIBUTING.md](CONTRIBUTING.md)."
+   ],
+   [
+    "## ⭐ Support",
+    "## ⭐ Apoyo"
+   ],
+   [
+    "If this helped you, **star the repo** and **[follow @RitOnchain on 𝕏](https://x.com/intent/follow?screen_name=RitOnchain)** for new AI trading tools almost every day.",
+    "Si te ayudó, **dale una estrella al repo** y **[sigue a @RitOnchain en 𝕏](https://x.com/intent/follow?screen_name=RitOnchain)** para ver nuevas herramientas de trading con IA casi a diario."
+   ],
+   [
+    "## ⚖️ License & disclaimer",
+    "## ⚖️ Licencia y aviso legal"
+   ],
+   [
+    "Code: MIT. Written content and data: CC BY 4.0. Credit **@RitOnchain** with a link back. See [LICENSE](LICENSE).",
+    "Código: MIT. Textos y datos: CC BY 4.0. Da crédito a **@RitOnchain** con un enlace. Ver [LICENSE](LICENSE)."
+   ],
+   [
+    "**Education only, not financial advice.** Past results do not predict future returns, models make mistakes, and automated trading can lose money fast. You are responsible for your trades and for following the law and each broker's terms. Unofficial community project, not affiliated with OpenAI or any tool listed. Read the [DISCLAIMER](DISCLAIMER.md).",
+    "**Solo con fines educativos, no es asesoramiento financiero.** Los resultados pasados no predicen rentabilidades futuras, los modelos se equivocan y el trading automático puede perder dinero rápido. Eres responsable de tus operaciones y de cumplir la ley y los términos de cada bróker. Proyecto comunitario no oficial, sin relación con OpenAI ni con las herramientas listadas. Lee el [DISCLAIMER](DISCLAIMER.md)."
+   ]
+  ],
+  "post": [
+   [
+    "| # | Need | Pick | What it does | ★ |  |",
+    "| # | Necesidad | Elección | Qué hace | ★ |  |"
+   ],
+   [
+    "[more →]",
+    "[ver más →]"
+   ],
+   [
+    "| Free market data |",
+    "| Datos de mercado gratis |"
+   ],
+   [
+    "| Research platform |",
+    "| Plataforma de análisis |"
+   ],
+   [
+    "| Backtesting |",
+    "| Backtesting |"
+   ],
+   [
+    "| MCP for stocks |",
+    "| MCP para acciones |"
+   ],
+   [
+    "| MCP for prediction markets |",
+    "| MCP para mercados de predicción |"
+   ],
+   [
+    "| Multi-agent framework |",
+    "| Framework multiagente |"
+   ],
+   [
+    "| TA library |",
+    "| Librería de análisis técnico |"
+   ],
+   [
+    "| Charting |",
+    "| Gráficos |"
+   ],
+   [
+    "| Portfolio optimisation |",
+    "| Optimización de carteras |"
+   ],
+   [
+    "| Course with code |",
+    "| Curso con código |"
+   ],
+   [
+    "| # | Skill | What it does | Effort |",
+    "| # | Skill | Qué hace (en inglés) | Esfuerzo |"
+   ],
+   [
+    "| # | Category | Prompts |",
+    "| # | Categoría (en inglés) | Prompts |"
+   ],
+   [
+    "**New AI trading tools land every week.** I post the best free AI tools, models and trading workflows almost every day on 𝕏: **[follow @RitOnchain](https://x.com/intent/follow?screen_name=RitOnchain)**. Learn the maths behind trading at **[hft.md](https://hft.md)** · Claude Code tools at **[quants.md](https://quants.md)**",
+    "**Cada semana salen nuevas herramientas de trading con IA.** Publico las mejores herramientas, modelos y flujos de trading con IA gratis casi a diario en 𝕏: **[sigue a @RitOnchain](https://x.com/intent/follow?screen_name=RitOnchain)**. Aprende las matemáticas del trading en **[hft.md](https://hft.md)** · herramientas de Claude Code en **[quants.md](https://quants.md)**"
+   ]
+  ]
+ }
+}

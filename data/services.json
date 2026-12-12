@@ -1,0 +1,478 @@
+[
+ {
+  "group": "Free market & economic data APIs (services)",
+  "name": "Alpha Vantage",
+  "desc": "Stocks, FX, crypto, fundamentals, 50+ technical indicators via REST",
+  "free": "Free tier (low daily limit)",
+  "link": "https://www.alphavantage.co/"
+ },
+ {
+  "group": "Free market & economic data APIs (services)",
+  "name": "Finnhub",
+  "desc": "Real-time quotes, fundamentals, news, earnings calendar, websockets",
+  "free": "Free tier",
+  "link": "https://finnhub.io/"
+ },
+ {
+  "group": "Free market & economic data APIs (services)",
+  "name": "Financial Modeling Prep",
+  "desc": "Fundamentals, statements, ratios, calendars",
+  "free": "Free tier",
+  "link": "https://site.financialmodelingprep.com/"
+ },
+ {
+  "group": "Free market & economic data APIs (services)",
+  "name": "Twelve Data",
+  "desc": "Stocks, FX, crypto time series + indicators",
+  "free": "Free tier",
+  "link": "https://twelvedata.com/"
+ },
+ {
+  "group": "Free market & economic data APIs (services)",
+  "name": "Tiingo",
+  "desc": "EOD prices, IEX intraday, news, crypto",
+  "free": "Free tier",
+  "link": "https://www.tiingo.com/"
+ },
+ {
+  "group": "Free market & economic data APIs (services)",
+  "name": "Polygon.io / Massive",
+  "desc": "US stocks/options/FX/crypto aggregates, websockets",
+  "free": "Free tier (delayed, limited)",
+  "link": "https://polygon.io/"
+ },
+ {
+  "group": "Free market & economic data APIs (services)",
+  "name": "EODHD",
+  "desc": "Global EOD, fundamentals, intraday",
+  "free": "Free tier (limited)",
+  "link": "https://eodhd.com/"
+ },
+ {
+  "group": "Free market & economic data APIs (services)",
+  "name": "Marketstack",
+  "desc": "Global EOD and intraday stock data",
+  "free": "Free tier",
+  "link": "https://marketstack.com/"
+ },
+ {
+  "group": "Free market & economic data APIs (services)",
+  "name": "Stooq",
+  "desc": "Free bulk historical daily/intraday CSVs for global markets",
+  "free": "Free",
+  "link": "https://stooq.com/db/"
+ },
+ {
+  "group": "Free market & economic data APIs (services)",
+  "name": "Nasdaq Data Link",
+  "desc": "Economic and financial datasets (many free)",
+  "free": "Free + paid datasets",
+  "link": "https://data.nasdaq.com/"
+ },
+ {
+  "group": "Free market & economic data APIs (services)",
+  "name": "FRED (St. Louis Fed)",
+  "desc": "800k+ US and international economic time series",
+  "free": "Free (API key)",
+  "link": "https://fred.stlouisfed.org/docs/api/fred/"
+ },
+ {
+  "group": "Free market & economic data APIs (services)",
+  "name": "SEC EDGAR APIs",
+  "desc": "Filings, XBRL company facts, submissions JSON",
+  "free": "Free",
+  "link": "https://www.sec.gov/search-filings/edgar-application-programming-interfaces"
+ },
+ {
+  "group": "Free market & economic data APIs (services)",
+  "name": "World Bank Data API",
+  "desc": "Global macro indicators",
+  "free": "Free",
+  "link": "https://datahelpdesk.worldbank.org/knowledgebase/topics/125589"
+ },
+ {
+  "group": "Free market & economic data APIs (services)",
+  "name": "IMF Data",
+  "desc": "Global macro and financial statistics",
+  "free": "Free",
+  "link": "https://data.imf.org/"
+ },
+ {
+  "group": "Free market & economic data APIs (services)",
+  "name": "OECD Data Explorer",
+  "desc": "OECD economic indicators (SDMX API)",
+  "free": "Free",
+  "link": "https://data-explorer.oecd.org/"
+ },
+ {
+  "group": "Free market & economic data APIs (services)",
+  "name": "CFTC Commitments of Traders",
+  "desc": "Weekly futures positioning reports",
+  "free": "Free",
+  "link": "https://www.cftc.gov/MarketReports/CommitmentsofTraders/index.htm"
+ },
+ {
+  "group": "Free market & economic data APIs (services)",
+  "name": "US Treasury Fiscal Data",
+  "desc": "Treasury yields, debt, auctions",
+  "free": "Free",
+  "link": "https://fiscaldata.treasury.gov/api-documentation/"
+ },
+ {
+  "group": "Crypto & on-chain data APIs (services)",
+  "name": "CoinGecko API",
+  "desc": "Crypto prices, market caps, exchanges, on-chain DEX data",
+  "free": "Free demo tier",
+  "link": "https://www.coingecko.com/en/api"
+ },
+ {
+  "group": "Crypto & on-chain data APIs (services)",
+  "name": "CoinMarketCap API",
+  "desc": "Crypto listings, quotes, metadata",
+  "free": "Free basic tier",
+  "link": "https://coinmarketcap.com/api/"
+ },
+ {
+  "group": "Crypto & on-chain data APIs (services)",
+  "name": "CryptoCompare / CoinDesk Data",
+  "desc": "Crypto OHLCV, social, news",
+  "free": "Free tier",
+  "link": "https://developers.coindesk.com/"
+ },
+ {
+  "group": "Crypto & on-chain data APIs (services)",
+  "name": "DefiLlama API",
+  "desc": "TVL, fees, yields, stablecoins, DEX volumes",
+  "free": "Free",
+  "link": "https://defillama.com/docs/api"
+ },
+ {
+  "group": "Crypto & on-chain data APIs (services)",
+  "name": "DexScreener API",
+  "desc": "DEX pairs, prices, liquidity across chains",
+  "free": "Free",
+  "link": "https://docs.dexscreener.com/api/reference"
+ },
+ {
+  "group": "Crypto & on-chain data APIs (services)",
+  "name": "GeckoTerminal API",
+  "desc": "DEX pools and OHLCV",
+  "free": "Free",
+  "link": "https://www.geckoterminal.com/dex-api"
+ },
+ {
+  "group": "Crypto & on-chain data APIs (services)",
+  "name": "Dune",
+  "desc": "SQL over blockchain data, dashboards, API",
+  "free": "Free tier",
+  "link": "https://dune.com/"
+ },
+ {
+  "group": "Crypto & on-chain data APIs (services)",
+  "name": "Etherscan API",
+  "desc": "EVM explorer data (balances, txs, contracts)",
+  "free": "Free tier",
+  "link": "https://docs.etherscan.io/"
+ },
+ {
+  "group": "Crypto & on-chain data APIs (services)",
+  "name": "Binance public market data",
+  "desc": "Bulk historical klines, trades, agg trades",
+  "free": "Free",
+  "link": "https://data.binance.vision/"
+ },
+ {
+  "group": "Crypto & on-chain data APIs (services)",
+  "name": "Hyperliquid API",
+  "desc": "Perp DEX market data and trading (testnet available)",
+  "free": "Free",
+  "link": "https://hyperliquid.gitbook.io/hyperliquid-docs/for-developers/api"
+ },
+ {
+  "group": "Crypto & on-chain data APIs (services)",
+  "name": "Polymarket API docs",
+  "desc": "Prediction market data and CLOB trading",
+  "free": "Free",
+  "link": "https://docs.polymarket.com/"
+ },
+ {
+  "group": "Crypto & on-chain data APIs (services)",
+  "name": "Kalshi API",
+  "desc": "Regulated US event contracts API (demo env)",
+  "free": "Free",
+  "link": "https://docs.kalshi.com/"
+ },
+ {
+  "group": "Brokers & exchanges with free API / paper / testnet",
+  "name": "Alpaca",
+  "desc": "Commission-free US stocks/options/crypto API with free paper trading",
+  "free": "Free paper + data tier",
+  "link": "https://alpaca.markets/"
+ },
+ {
+  "group": "Brokers & exchanges with free API / paper / testnet",
+  "name": "Interactive Brokers API",
+  "desc": "TWS/Gateway API, Client Portal Web API; paper accounts",
+  "free": "Free API (account needed)",
+  "link": "https://www.interactivebrokers.com/en/trading/ib-api.php"
+ },
+ {
+  "group": "Brokers & exchanges with free API / paper / testnet",
+  "name": "Tradier",
+  "desc": "Brokerage API with sandbox",
+  "free": "Free sandbox",
+  "link": "https://tradier.com/"
+ },
+ {
+  "group": "Brokers & exchanges with free API / paper / testnet",
+  "name": "tastytrade API",
+  "desc": "Options-focused brokerage API with sandbox",
+  "free": "Free API",
+  "link": "https://developer.tastytrade.com/"
+ },
+ {
+  "group": "Brokers & exchanges with free API / paper / testnet",
+  "name": "Charles Schwab Developer Portal",
+  "desc": "Schwab trader API (ex-TD Ameritrade)",
+  "free": "Free API (account needed)",
+  "link": "https://developer.schwab.com/"
+ },
+ {
+  "group": "Brokers & exchanges with free API / paper / testnet",
+  "name": "OANDA v20 API",
+  "desc": "FX/CFD REST + streaming, practice accounts",
+  "free": "Free practice",
+  "link": "https://developer.oanda.com/"
+ },
+ {
+  "group": "Brokers & exchanges with free API / paper / testnet",
+  "name": "Zerodha Kite Connect",
+  "desc": "Indian markets trading API",
+  "free": "Paid API; free personal tier for orders (check)",
+  "link": "https://kite.trade/"
+ },
+ {
+  "group": "Brokers & exchanges with free API / paper / testnet",
+  "name": "Upstox API",
+  "desc": "Indian markets trading API",
+  "free": "Free API",
+  "link": "https://upstox.com/developer/api-documentation/"
+ },
+ {
+  "group": "Brokers & exchanges with free API / paper / testnet",
+  "name": "Binance Spot Testnet",
+  "desc": "Exchange testnet for paper crypto trading",
+  "free": "Free",
+  "link": "https://testnet.binance.vision/"
+ },
+ {
+  "group": "Brokers & exchanges with free API / paper / testnet",
+  "name": "Bybit Testnet",
+  "desc": "Derivatives testnet",
+  "free": "Free",
+  "link": "https://testnet.bybit.com/"
+ },
+ {
+  "group": "Charting & screeners",
+  "name": "TradingView",
+  "desc": "Charts, screeners, Pine Script, paper trading",
+  "free": "Free plan",
+  "link": "https://www.tradingview.com/"
+ },
+ {
+  "group": "Charting & screeners",
+  "name": "TradingView Pine Script docs",
+  "desc": "Pine v6 reference for indicators/strategies",
+  "free": "Free",
+  "link": "https://www.tradingview.com/pine-script-docs/"
+ },
+ {
+  "group": "Charting & screeners",
+  "name": "Finviz",
+  "desc": "Stock screener, heatmaps",
+  "free": "Free (delayed)",
+  "link": "https://finviz.com/"
+ },
+ {
+  "group": "Hosted backtesting",
+  "name": "QuantConnect",
+  "desc": "Cloud backtesting/live on LEAN, free tier with data",
+  "free": "Free tier",
+  "link": "https://www.quantconnect.com/"
+ },
+ {
+  "group": "Dataset hubs",
+  "name": "Kaggle",
+  "desc": "Free datasets + free notebooks/GPU",
+  "free": "Free",
+  "link": "https://www.kaggle.com/datasets?search=stock"
+ },
+ {
+  "group": "Dataset hubs",
+  "name": "Hugging Face Datasets (finance)",
+  "desc": "Financial text and market datasets",
+  "free": "Free",
+  "link": "https://huggingface.co/datasets?search=finance"
+ },
+ {
+  "group": "Dataset hubs",
+  "name": "Kenneth French Data Library",
+  "desc": "Fama-French factor returns",
+  "free": "Free",
+  "link": "https://mba.tuck.dartmouth.edu/pages/faculty/ken.french/data_library.html"
+ },
+ {
+  "group": "Dataset hubs",
+  "name": "AQR Datasets",
+  "desc": "Factor and long-history datasets",
+  "free": "Free",
+  "link": "https://www.aqr.com/Insights/Datasets"
+ },
+ {
+  "group": "Dataset hubs",
+  "name": "Open Source Asset Pricing",
+  "desc": "200+ replicated anomaly signals",
+  "free": "Free",
+  "link": "https://www.openassetpricing.com/"
+ },
+ {
+  "group": "Free learning resources (services)",
+  "name": "Quantpedia (free strategies)",
+  "desc": "Encyclopedia of quant strategies (free tier)",
+  "free": "Free tier",
+  "link": "https://quantpedia.com/"
+ },
+ {
+  "group": "Free learning resources (services)",
+  "name": "SSRN Financial Economics",
+  "desc": "Working papers on finance/quant",
+  "free": "Free",
+  "link": "https://www.ssrn.com/index.cfm/en/fen/"
+ },
+ {
+  "group": "Free learning resources (services)",
+  "name": "arXiv q-fin",
+  "desc": "Quant finance preprints",
+  "free": "Free",
+  "link": "https://arxiv.org/archive/q-fin"
+ },
+ {
+  "group": "Free learning resources (services)",
+  "name": "MIT OCW 18.S096 Topics in Mathematics with Applications in Finance",
+  "desc": "University course with lectures",
+  "free": "Free",
+  "link": "https://ocw.mit.edu/courses/18-s096-topics-in-mathematics-with-applications-in-finance-fall-2013/"
+ },
+ {
+  "group": "Free learning resources (services)",
+  "name": "Coursera Machine Learning for Trading (audit)",
+  "desc": "Course series (free audit)",
+  "free": "Free audit",
+  "link": "https://www.coursera.org/specializations/machine-learning-trading"
+ },
+ {
+  "group": "Free learning resources (services)",
+  "name": "QuantStart articles",
+  "desc": "Algorithmic trading tutorials",
+  "free": "Free",
+  "link": "https://www.quantstart.com/articles/"
+ },
+ {
+  "group": "Free learning resources (services)",
+  "name": "Investopedia",
+  "desc": "Definitions and trading basics",
+  "free": "Free",
+  "link": "https://www.investopedia.com/"
+ },
+ {
+  "group": "Free learning resources (services)",
+  "name": "CME Group Education",
+  "desc": "Futures and options education",
+  "free": "Free",
+  "link": "https://www.cmegroup.com/education.html"
+ },
+ {
+  "group": "Free learning resources (services)",
+  "name": "Options Industry Council",
+  "desc": "Options education",
+  "free": "Free",
+  "link": "https://www.optionseducation.org/"
+ },
+ {
+  "group": "Free learning resources (services)",
+  "name": "Babypips School of Pipsology",
+  "desc": "Forex course for beginners",
+  "free": "Free",
+  "link": "https://www.babypips.com/learn/forex"
+ },
+ {
+  "group": "Official Astra / MCP references and directories",
+  "name": "OpenAI GPT-6.3 Astra announcement",
+  "desc": "Official launch post",
+  "free": "Free",
+  "link": "https://openai.com/index/introducing-gpt-6-3-astra/"
+ },
+ {
+  "group": "Official Astra / MCP references and directories",
+  "name": "OpenAI GPT-6.3 Astra model page",
+  "desc": "Specs, pricing, tools",
+  "free": "Free",
+  "link": "https://developers.openai.com/api/docs/models/gpt-6.3-astra"
+ },
+ {
+  "group": "Official Astra / MCP references and directories",
+  "name": "OpenAI MCP guide",
+  "desc": "Connect MCP servers in Responses API",
+  "free": "Free",
+  "link": "https://developers.openai.com/api/docs/guides/tools-connectors-mcp"
+ },
+ {
+  "group": "Official Astra / MCP references and directories",
+  "name": "OpenAI computer use guide",
+  "desc": "Computer use tool",
+  "free": "Free",
+  "link": "https://developers.openai.com/api/docs/guides/tools-computer-use"
+ },
+ {
+  "group": "Official Astra / MCP references and directories",
+  "name": "OpenAI reasoning guide",
+  "desc": "Reasoning effort",
+  "free": "Free",
+  "link": "https://developers.openai.com/api/docs/guides/reasoning"
+ },
+ {
+  "group": "Official Astra / MCP references and directories",
+  "name": "Model Context Protocol",
+  "desc": "MCP spec and docs",
+  "free": "Free",
+  "link": "https://modelcontextprotocol.io/"
+ },
+ {
+  "group": "Official Astra / MCP references and directories",
+  "name": "MCP Registry",
+  "desc": "Official MCP server registry",
+  "free": "Free",
+  "link": "https://registry.modelcontextprotocol.io/"
+ },
+ {
+  "group": "Official Astra / MCP references and directories",
+  "name": "Smithery",
+  "desc": "Hosted MCP server directory",
+  "free": "Free tier",
+  "link": "https://smithery.ai/"
+ },
+ {
+  "group": "Official Astra / MCP references and directories",
+  "name": "mcp.so",
+  "desc": "MCP server directory",
+  "free": "Free",
+  "link": "https://mcp.so/"
+ },
+ {
+  "group": "Official Astra / MCP references and directories",
+  "name": "Glama MCP directory",
+  "desc": "MCP server directory",
+  "free": "Free",
+  "link": "https://glama.ai/mcp/servers"
+ }
+]

@@ -1,0 +1,8 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Learn quant trading with Claude → awesome-claude-trading
+    url: https://github.com/RitOnchain/awesome-claude-trading
+    about: Strategies, runnable backtests and prompts.
+  - name: Follow @RitOnchain
+    url: https://x.com/RitOnchain
+    about: New AI trading tools almost every day.

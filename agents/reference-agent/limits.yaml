@@ -1,0 +1,13 @@
+# Example hard limits (copy into your own agent; enforce them in code, never in the prompt)
+risk_limits:
+  mode: paper            # paper | live (live requires ALLOW_LIVE=1 env AND a manual confirm)
+  max_risk_per_trade_pct: 0.5
+  max_daily_loss_pct: 2.0
+  max_open_positions: 5
+  max_orders_per_day: 20
+  max_leverage: 2
+  allowed_symbols: [SPY, QQQ, AAPL, MSFT, NVDA, BTC/USD, ETH/USD]
+  allowed_order_types: [limit, stop_limit]
+  require_stop_loss: true
+  trading_hours: "09:35-15:50 America/New_York"
+  kill_switch_file: /tmp/KILL_TRADING

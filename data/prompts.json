@@ -1,0 +1,874 @@
+[
+ {
+  "id": "13.1.1",
+  "category": "Pre-market & daily",
+  "file": "01-premarket-and-daily",
+  "title": "Morning market brief",
+  "effort": "medium",
+  "text": "Using live data from my tools only, build today's pre-market brief for {date} ({timezone}): index futures, VIX, DXY, US10Y, oil, gold, BTC with % change; high-impact economic events with ET time, consensus, prior; notable earnings; top 5 movers with catalysts. End with 'What would change my bias today'. Cite source + timestamp for every number."
+ },
+ {
+  "id": "13.1.2",
+  "category": "Pre-market & daily",
+  "file": "01-premarket-and-daily",
+  "title": "Watchlist levels",
+  "effort": "medium",
+  "text": "For {tickers}, give prior-day high/low/close, weekly high/low, 20/50/200-day SMA, ATR(14), and pre-market gap %. Compute in code from the bars I provide. Output one table, then 1 line per ticker on what matters today."
+ },
+ {
+  "id": "13.1.3",
+  "category": "Pre-market & daily",
+  "file": "01-premarket-and-daily",
+  "title": "Gap scanner explanation",
+  "effort": "medium",
+  "text": "Here are today's top pre-market gappers {table}. For each, classify the catalyst (earnings, guidance, M&A, analyst, sector sympathy, no news), float/liquidity risk, and whether gap-and-go or gap-fill is historically more common for that catalyst type. Flag low-float names as high risk."
+ },
+ {
+  "id": "13.1.4",
+  "category": "Pre-market & daily",
+  "file": "01-premarket-and-daily",
+  "title": "End-of-day recap",
+  "effort": "low",
+  "text": "Summarise today's session for {indices/tickers}: performance, breadth, sector leaders/laggards, volume vs average, notable news. 150 words max, then 3 bullets for tomorrow."
+ },
+ {
+  "id": "13.1.5",
+  "category": "Pre-market & daily",
+  "file": "01-premarket-and-daily",
+  "title": "Weekly game plan",
+  "effort": "high",
+  "text": "Using the last 4 weeks of data for {tickers} and next week's calendar, produce a weekly plan: market regime, key events per day, levels per ticker, which setups I should focus on and which to avoid given volatility."
+ },
+ {
+  "id": "13.1.6",
+  "category": "Pre-market & daily",
+  "file": "01-premarket-and-daily",
+  "title": "Event-day playbook",
+  "effort": "high",
+  "text": "Tomorrow is {event} (e.g., CPI/FOMC/NFP). Explain historically how {assets} behaved around the release (use data I provide), typical first-hour volatility, and give me a 3-scenario playbook (hot/inline/cool) with levels and position-size adjustments."
+ },
+ {
+  "id": "13.1.7",
+  "category": "Pre-market & daily",
+  "file": "01-premarket-and-daily",
+  "title": "Sector rotation snapshot",
+  "effort": "medium",
+  "text": "Compute 1W/1M/3M relative performance of the 11 SPDR sector ETFs vs SPY from the data given; rank them; describe rotation (defensive vs cyclical) in 5 bullets."
+ },
+ {
+  "id": "13.1.8",
+  "category": "Pre-market & daily",
+  "file": "01-premarket-and-daily",
+  "title": "Calendar to my timezone",
+  "effort": "low",
+  "text": "Convert this week's economic calendar {table} to Asia/Kolkata time and highlight events that fall during my trading hours {hours}."
+ },
+ {
+  "id": "13.2.1",
+  "category": "Chart & candlestick reading",
+  "file": "02-chart-and-candlestick-reading",
+  "title": "Structured chart read",
+  "effort": "medium",
+  "text": "Read the attached chart. Return: Timeframe, Trend (with swing points), Key levels (only prices you can read on the axis), Last-10-bar candlestick patterns, Indicator readings, Volume behaviour, Bull scenario, Bear scenario, Invalidation, Confidence 0-100. Write 'unreadable' instead of guessing."
+ },
+ {
+  "id": "13.2.2",
+  "category": "Chart & candlestick reading",
+  "file": "02-chart-and-candlestick-reading",
+  "title": "Candlestick explainer on my chart",
+  "effort": "low",
+  "text": "Circle-by-description: identify every candlestick pattern visible in the last 20 candles of this screenshot, explain what each implies and how reliable it is in this context (trend location, volume)."
+ },
+ {
+  "id": "13.2.3",
+  "category": "Chart & candlestick reading",
+  "file": "02-chart-and-candlestick-reading",
+  "title": "Pattern base-rate check",
+  "effort": "high",
+  "text": "Using the attached 10y daily CSV for {ticker}, detect all bullish engulfing patterns with code, then compute forward 5- and 10-day returns, win rate and sample size vs the unconditional baseline. Is the pattern useful here?"
+ },
+ {
+  "id": "13.2.4",
+  "category": "Chart & candlestick reading",
+  "file": "02-chart-and-candlestick-reading",
+  "title": "Support/resistance from data",
+  "effort": "high",
+  "text": "Compute support/resistance zones for {ticker} from the OHLCV data using swing-point clustering (code). Return zones with touch count, last touch date and strength score; plot them."
+ },
+ {
+  "id": "13.2.5",
+  "category": "Chart & candlestick reading",
+  "file": "02-chart-and-candlestick-reading",
+  "title": "Chart pattern identification",
+  "effort": "medium",
+  "text": "Is there a classic chart pattern (flag, pennant, wedge, triangle, head & shoulders, double top/bottom, cup & handle) on this chart? Give the measured-move target, the breakout level, and what volume should do on a valid breakout."
+ },
+ {
+  "id": "13.2.6",
+  "category": "Chart & candlestick reading",
+  "file": "02-chart-and-candlestick-reading",
+  "title": "Compare two charts",
+  "effort": "medium",
+  "text": "Compare these two screenshots ({ticker A} vs {ticker B}): relative strength, structure, which has the cleaner setup and why."
+ },
+ {
+  "id": "13.2.7",
+  "category": "Chart & candlestick reading",
+  "file": "02-chart-and-candlestick-reading",
+  "title": "Order-flow / heatmap read",
+  "effort": "high",
+  "text": "Read this order-book heatmap / footprint screenshot: where is resting liquidity, signs of absorption or spoofing, and how that changes the short-term bias. State uncertainty clearly."
+ },
+ {
+  "id": "13.2.8",
+  "category": "Chart & candlestick reading",
+  "file": "02-chart-and-candlestick-reading",
+  "title": "Indicator divergence finder",
+  "effort": "high",
+  "text": "With the CSV provided, compute RSI(14) and MACD and find regular and hidden divergences in the last 120 bars with code; list them with dates and plot."
+ },
+ {
+  "id": "13.2.9",
+  "category": "Chart & candlestick reading",
+  "file": "02-chart-and-candlestick-reading",
+  "title": "Volume profile read",
+  "effort": "medium",
+  "text": "From the attached volume profile chart, identify POC, value area high/low, low-volume nodes, and what they imply for the next session's likely rotation or trend."
+ },
+ {
+  "id": "13.3.1",
+  "category": "Multi-timeframe analysis",
+  "file": "03-multi-timeframe",
+  "title": "Top-down 4 TF",
+  "effort": "high",
+  "text": "Do a top-down analysis of {ticker} using these 4 screenshots/CSVs (1W, 1D, 4H, 1H). Table per timeframe, then an aligned plan: bias, trigger, stop, targets, R:R, what cancels it."
+ },
+ {
+  "id": "13.3.2",
+  "category": "Multi-timeframe analysis",
+  "file": "03-multi-timeframe",
+  "title": "Conflict resolver",
+  "effort": "high",
+  "text": "My daily chart says uptrend but my 1H says downtrend on {ticker}. Using the data, explain the conflict, which timeframe should govern my holding period of {period}, and a rule set for entries in this situation."
+ },
+ {
+  "id": "13.3.3",
+  "category": "Multi-timeframe analysis",
+  "file": "03-multi-timeframe",
+  "title": "Intraday plan from higher TF",
+  "effort": "medium",
+  "text": "Given daily levels {levels}, build an intraday plan for {ticker} for the open: opening range rules, VWAP behaviour, which levels are targets vs entries."
+ },
+ {
+  "id": "13.3.4",
+  "category": "Multi-timeframe analysis",
+  "file": "03-multi-timeframe",
+  "title": "Swing vs day classification",
+  "effort": "medium",
+  "text": "Based on ATR, trend strength and upcoming events for {tickers}, classify each as better for day trading, swing trading or neither this week. Explain."
+ },
+ {
+  "id": "13.3.5",
+  "category": "Multi-timeframe analysis",
+  "file": "03-multi-timeframe",
+  "title": "Trend strength scoring",
+  "effort": "high",
+  "text": "For {tickers} compute ADX(14), slope of 50 SMA, % above 200 SMA, and higher-high count over 60 bars in code; combine into a 0-100 trend score and rank."
+ },
+ {
+  "id": "13.3.6",
+  "category": "Multi-timeframe analysis",
+  "file": "03-multi-timeframe",
+  "title": "Weekly open/close bias",
+  "effort": "medium",
+  "text": "Analyse how {ticker} behaved after weekly closes above/below the prior week's high/low over the last 5 years (code). Report probabilities and sample sizes."
+ },
+ {
+  "id": "13.3.7",
+  "category": "Multi-timeframe analysis",
+  "file": "03-multi-timeframe",
+  "title": "Higher-timeframe liquidity map",
+  "effort": "high",
+  "text": "Mark equal highs/lows, prior week/month highs/lows and untested gaps for {ticker} on daily and weekly data; explain likely liquidity targets."
+ },
+ {
+  "id": "13.4.1",
+  "category": "Earnings, 10-K & fundamentals",
+  "file": "04-earnings-and-filings",
+  "title": "Earnings 5-minute teardown",
+  "effort": "high",
+  "text": "Here is {company}'s earnings release and consensus {numbers}. Give: beat/miss table (rev, EPS, key KPIs, guidance), YoY/QoQ changes, margin drivers, guidance wording changes, and 5-bullet TL;DR. Quote the release for every number."
+ },
+ {
+  "id": "13.4.2",
+  "category": "Earnings, 10-K & fundamentals",
+  "file": "04-earnings-and-filings",
+  "title": "Call transcript tone shift",
+  "effort": "xhigh",
+  "text": "Compare these 4 earnings call transcripts. Track management tone on demand, pricing, margins, capex and hiring; list new hedging phrases; quote evidence; summarise what changed."
+ },
+ {
+  "id": "13.4.3",
+  "category": "Earnings, 10-K & fundamentals",
+  "file": "04-earnings-and-filings",
+  "title": "10-K risk factor diff",
+  "effort": "xhigh",
+  "text": "Here are this year's and last year's 10-K Item 1A. List new, removed and materially expanded risk factors with quotes and why each matters to investors."
+ },
+ {
+  "id": "13.4.4",
+  "category": "Earnings, 10-K & fundamentals",
+  "file": "04-earnings-and-filings",
+  "title": "Accounting red flags",
+  "effort": "xhigh",
+  "text": "Scan these financial statements (3 years) for red flags: DSO trend, inventory vs sales, capitalised costs, non-GAAP adjustments growth, cash flow vs net income divergence, auditor changes. Rate severity."
+ },
+ {
+  "id": "13.4.5",
+  "category": "Earnings, 10-K & fundamentals",
+  "file": "04-earnings-and-filings",
+  "title": "Quick DCF with sensitivity",
+  "effort": "xhigh",
+  "text": "Build a simple 5-year DCF for {company} from these financials using code; show assumptions, WACC, terminal growth, and a sensitivity table (WACC × g). Then state which assumption matters most."
+ },
+ {
+  "id": "13.4.6",
+  "category": "Earnings, 10-K & fundamentals",
+  "file": "04-earnings-and-filings",
+  "title": "Comps table",
+  "effort": "high",
+  "text": "Build a comparable-companies table for {company} vs {peers}: EV/Sales, EV/EBITDA, P/E, growth, margins, from the data provided; identify whether it trades rich or cheap and why."
+ },
+ {
+  "id": "13.4.7",
+  "category": "Earnings, 10-K & fundamentals",
+  "file": "04-earnings-and-filings",
+  "title": "Insider & institutional check",
+  "effort": "medium",
+  "text": "Summarise Form 4 insider transactions in the last 6 months and 13F changes for {ticker} from the filings provided; separate planned 10b5-1 sales from discretionary trades."
+ },
+ {
+  "id": "13.4.8",
+  "category": "Earnings, 10-K & fundamentals",
+  "file": "04-earnings-and-filings",
+  "title": "Earnings implied move",
+  "effort": "high",
+  "text": "From the option chain, compute the earnings implied move (ATM straddle) for {ticker} and compare with the last 8 actual earnings moves (data provided). Is IV rich or cheap?"
+ },
+ {
+  "id": "13.4.9",
+  "category": "Earnings, 10-K & fundamentals",
+  "file": "04-earnings-and-filings",
+  "title": "Business model in plain English",
+  "effort": "low",
+  "text": "Explain how {company} makes money, its top 3 revenue drivers, main competitors and key risk, for a beginner, in 200 words."
+ },
+ {
+  "id": "13.5.1",
+  "category": "Options",
+  "file": "05-options",
+  "title": "Strategy chooser",
+  "effort": "high",
+  "text": "My view on {ticker}: {direction}, {vol view}, {horizon}. Risk budget {amount}. Using this chain, compare 3 suitable strategies with max P/L, breakevens, POP, Greeks (compute in code), liquidity. Recommend one with entry/exit rules."
+ },
+ {
+  "id": "13.5.2",
+  "category": "Options",
+  "file": "05-options",
+  "title": "Greeks explainer on my position",
+  "effort": "medium",
+  "text": "Explain the Greeks of my position {legs} in plain English: what happens to P/L if the stock moves ±5%, IV drops 10 points, or 7 days pass. Compute in code."
+ },
+ {
+  "id": "13.5.3",
+  "category": "Options",
+  "file": "05-options",
+  "title": "Covered call / CSP planner",
+  "effort": "medium",
+  "text": "I own {shares} of {ticker} at {cost}. Suggest covered call strikes/expiries that balance premium vs upside cap; show annualised yield and assignment probability."
+ },
+ {
+  "id": "13.5.4",
+  "category": "Options",
+  "file": "05-options",
+  "title": "IV rank & term structure",
+  "effort": "high",
+  "text": "From these chains across expiries, compute ATM IV term structure, 25-delta skew, IV rank vs the provided 1y IV history and HV20; interpret."
+ },
+ {
+  "id": "13.5.5",
+  "category": "Options",
+  "file": "05-options",
+  "title": "Adjustment plan",
+  "effort": "high",
+  "text": "My {strategy} on {ticker} is being tested (price now {price}). Give adjustment options (roll, close, convert), cost/benefit of each, and the rule I should pre-commit to."
+ },
+ {
+  "id": "13.5.6",
+  "category": "Options",
+  "file": "05-options",
+  "title": "0DTE risk check",
+  "effort": "high",
+  "text": "I'm considering 0DTE {strategy} on SPX. Quantify gamma risk, worst-case scenarios for a 1% move in the last hour, and position-size limits. Be blunt about risks."
+ },
+ {
+  "id": "13.5.7",
+  "category": "Options",
+  "file": "05-options",
+  "title": "Payoff diagram code",
+  "effort": "medium",
+  "text": "Write Python to plot the expiry and T+N payoff of {legs} using Black-Scholes with IV {iv}, r {r}."
+ },
+ {
+  "id": "13.5.8",
+  "category": "Options",
+  "file": "05-options",
+  "title": "Wheel strategy rules",
+  "effort": "medium",
+  "text": "Write a complete rule set for running the wheel on {ticker} including strike selection by delta, earnings avoidance, assignment handling and when to stop."
+ },
+ {
+  "id": "13.6.1",
+  "category": "Crypto & on-chain",
+  "file": "06-crypto-and-onchain",
+  "title": "Token due diligence",
+  "effort": "high",
+  "text": "Due-diligence {token} on {chain} using my explorer/DEX/DefiLlama tools: supply, FDV, unlocks, holder concentration, liquidity, contract permissions (mint, blacklist, proxy), TVL/fees. Scorecard + red flags."
+ },
+ {
+  "id": "13.6.2",
+  "category": "Crypto & on-chain",
+  "file": "06-crypto-and-onchain",
+  "title": "Funding & OI read",
+  "effort": "high",
+  "text": "From funding rates, OI and price for {asset} across venues (data provided), describe positioning, crowding, and squeeze risk; annualise funding."
+ },
+ {
+  "id": "13.6.3",
+  "category": "Crypto & on-chain",
+  "file": "06-crypto-and-onchain",
+  "title": "Exchange flow interpretation",
+  "effort": "high",
+  "text": "Interpret these exchange inflow/outflow and stablecoin supply series for BTC/ETH over 30 days; regime call and confidence."
+ },
+ {
+  "id": "13.6.4",
+  "category": "Crypto & on-chain",
+  "file": "06-crypto-and-onchain",
+  "title": "Memecoin risk triage",
+  "effort": "medium",
+  "text": "For this new token {contract}, list instant red flags (liquidity locked?, dev holdings, mint authority, honeypot tests, top holders) from tool data. Default answer: high risk."
+ },
+ {
+  "id": "13.6.5",
+  "category": "Crypto & on-chain",
+  "file": "06-crypto-and-onchain",
+  "title": "DeFi yield sanity check",
+  "effort": "high",
+  "text": "Is this yield {pool, APY} sustainable? Break down source (fees vs emissions), IL risk, smart-contract and depeg risk, and realistic net APY."
+ },
+ {
+  "id": "13.6.6",
+  "category": "Crypto & on-chain",
+  "file": "06-crypto-and-onchain",
+  "title": "Narrative tracker",
+  "effort": "medium",
+  "text": "From these headlines and social posts, cluster crypto narratives this week, rank by momentum, list top tokens per narrative, and flag paid promotion."
+ },
+ {
+  "id": "13.6.7",
+  "category": "Crypto & on-chain",
+  "file": "06-crypto-and-onchain",
+  "title": "Wallet profiler",
+  "effort": "high",
+  "text": "Profile wallet {address}: holdings, PnL estimate, typical hold time, tokens traded, behaviour pattern; is it worth following? State limitations."
+ },
+ {
+  "id": "13.6.8",
+  "category": "Crypto & on-chain",
+  "file": "06-crypto-and-onchain",
+  "title": "Perp trade plan",
+  "effort": "high",
+  "text": "Plan a perp trade on {asset}: entry, stop, size with leverage {x}, liquidation price, funding cost over {days}, and why the liquidation price must be far beyond the stop. Testnet first."
+ },
+ {
+  "id": "13.7.1",
+  "category": "Risk & position sizing",
+  "file": "07-risk-and-position-sizing",
+  "title": "Size this trade",
+  "effort": "low",
+  "text": "Equity {E}, risk {r}%, entry {entry}, stop {stop}, instrument {specs}. Compute size, notional, margin, leverage, % equity at risk. Show the formula."
+ },
+ {
+  "id": "13.7.2",
+  "category": "Risk & position sizing",
+  "file": "07-risk-and-position-sizing",
+  "title": "Portfolio heat",
+  "effort": "medium",
+  "text": "Here are my open positions with stops. Compute total open risk (portfolio heat) in $ and % equity, correlation clusters, and whether I can take a new trade under a 6% heat cap."
+ },
+ {
+  "id": "13.7.3",
+  "category": "Risk & position sizing",
+  "file": "07-risk-and-position-sizing",
+  "title": "Kelly sanity",
+  "effort": "medium",
+  "text": "My stats: win rate {p}, avg win {W}, avg loss {L}. Compute full Kelly, half and quarter Kelly, expectancy, and risk of ruin for a 50% drawdown. Recommend a fraction."
+ },
+ {
+  "id": "13.7.4",
+  "category": "Risk & position sizing",
+  "file": "07-risk-and-position-sizing",
+  "title": "Drawdown recovery plan",
+  "effort": "medium",
+  "text": "I'm in a {x}% drawdown. Compute the gain needed to recover, propose a size-down schedule and conditions to size back up."
+ },
+ {
+  "id": "13.7.5",
+  "category": "Risk & position sizing",
+  "file": "07-risk-and-position-sizing",
+  "title": "ATR stop calculator",
+  "effort": "low",
+  "text": "Compute ATR(14) from these bars and suggest 1.5× and 2× ATR stops for long and short from {entry}; show resulting position sizes for {risk}."
+ },
+ {
+  "id": "13.7.6",
+  "category": "Risk & position sizing",
+  "file": "07-risk-and-position-sizing",
+  "title": "Correlation check",
+  "effort": "medium",
+  "text": "Compute 60-day rolling correlations among {tickers} and tell me which positions are effectively the same bet."
+ },
+ {
+  "id": "13.7.7",
+  "category": "Risk & position sizing",
+  "file": "07-risk-and-position-sizing",
+  "title": "Risk rulebook",
+  "effort": "high",
+  "text": "Write me a one-page risk rulebook (per-trade risk, daily/weekly loss limits, max positions, news rules, leverage) for a {style} trader with {equity} account."
+ },
+ {
+  "id": "13.7.8",
+  "category": "Risk & position sizing",
+  "file": "07-risk-and-position-sizing",
+  "title": "Stress my book",
+  "effort": "high",
+  "text": "Stress test my portfolio {positions} against 2008, Covid March 2020, 2022 rate shock and a −10% overnight gap using historical returns (code). Output P/L per scenario."
+ },
+ {
+  "id": "13.8.1",
+  "category": "Backtest generation",
+  "file": "08-backtest-generation",
+  "title": "Backtest from plain English",
+  "effort": "xhigh",
+  "text": "Write a backtesting.py (or vectorbt) backtest for: {rules}. Data: {source}. Signals on bar close, execute next bar open. Commission {c}, slippage {s}. Report CAGR, Sharpe, Sortino, max DD, win rate, PF, trades; plot equity and drawdown; 70/30 IS/OOS split."
+ },
+ {
+  "id": "13.8.2",
+  "category": "Backtest generation",
+  "file": "08-backtest-generation",
+  "title": "Walk-forward harness",
+  "effort": "xhigh",
+  "text": "Add walk-forward optimisation to this backtest: rolling 3y train / 6m test, parameter grid {grid}, aggregate OOS equity, report parameter stability."
+ },
+ {
+  "id": "13.8.3",
+  "category": "Backtest generation",
+  "file": "08-backtest-generation",
+  "title": "Bias audit",
+  "effort": "xhigh",
+  "text": "Audit this backtest code for look-ahead bias, survivorship bias, data snooping, unrealistic fills and missing costs. List issues by severity with exact line references and fixes."
+ },
+ {
+  "id": "13.8.4",
+  "category": "Backtest generation",
+  "file": "08-backtest-generation",
+  "title": "Monte Carlo of trades",
+  "effort": "high",
+  "text": "Given this trade list, run 10,000 Monte Carlo reshuffles/bootstraps; report distribution of max drawdown, final equity, and probability of a 30% drawdown."
+ },
+ {
+  "id": "13.8.5",
+  "category": "Backtest generation",
+  "file": "08-backtest-generation",
+  "title": "Convert Pine to Python",
+  "effort": "high",
+  "text": "Convert this Pine Script strategy to Python (pandas + backtesting.py) exactly, including repaint-safe logic; run on the CSV and compare trade counts."
+ },
+ {
+  "id": "13.8.6",
+  "category": "Backtest generation",
+  "file": "08-backtest-generation",
+  "title": "Parameter robustness heatmap",
+  "effort": "high",
+  "text": "Sweep {param1} and {param2} across ranges and plot a Sharpe heatmap; tell me if the chosen parameters sit on a plateau or a spike."
+ },
+ {
+  "id": "13.8.7",
+  "category": "Backtest generation",
+  "file": "08-backtest-generation",
+  "title": "Crypto bot strategy file",
+  "effort": "high",
+  "text": "Write a Freqtrade strategy class implementing {rules} with ROI table, stoploss, trailing stop, and informative timeframe {tf}; explain how to backtest it with freqtrade CLI."
+ },
+ {
+  "id": "13.8.8",
+  "category": "Backtest generation",
+  "file": "08-backtest-generation",
+  "title": "Event study",
+  "effort": "xhigh",
+  "text": "Run an event study: average abnormal returns of {universe} around {event type} (−5 to +10 days) vs SPY, with t-stats, using data provided."
+ },
+ {
+  "id": "13.9.1",
+  "category": "Journaling & review",
+  "file": "09-journaling-and-review",
+  "title": "Journal entry from fills",
+  "effort": "low",
+  "text": "Convert these fills into journal rows: date, symbol, side, qty, entry, exit, stop, R, setup, duration, notes. Ask me for missing stops."
+ },
+ {
+  "id": "13.9.2",
+  "category": "Journaling & review",
+  "file": "09-journaling-and-review",
+  "title": "Weekly review",
+  "effort": "medium",
+  "text": "Review my trades this week vs my rules {rules}: R by setup, rule breaks, best and worst trades, 3 changes for next week."
+ },
+ {
+  "id": "13.9.3",
+  "category": "Journaling & review",
+  "file": "09-journaling-and-review",
+  "title": "Costly behaviours",
+  "effort": "high",
+  "text": "From a year of journal data, find the 5 behaviours that cost the most R (e.g., moving stops, late entries, oversizing after wins). Quantify each."
+ },
+ {
+  "id": "13.9.4",
+  "category": "Journaling & review",
+  "file": "09-journaling-and-review",
+  "title": "Time-of-day edge",
+  "effort": "medium",
+  "text": "Break down my P/L by hour, weekday and holding time; where is my edge and where should I stop trading?"
+ },
+ {
+  "id": "13.9.5",
+  "category": "Journaling & review",
+  "file": "09-journaling-and-review",
+  "title": "Setup scorecard",
+  "effort": "medium",
+  "text": "Build a scorecard per setup: trades, win rate, avg R, expectancy, max losing streak; recommend which setups to keep, refine or drop."
+ },
+ {
+  "id": "13.9.6",
+  "category": "Journaling & review",
+  "file": "09-journaling-and-review",
+  "title": "Screenshot post-mortem",
+  "effort": "medium",
+  "text": "Here are entry and exit screenshots for this trade plus my notes. What did I see correctly, what did I miss, and was the outcome luck or process?"
+ },
+ {
+  "id": "13.9.7",
+  "category": "Journaling & review",
+  "file": "09-journaling-and-review",
+  "title": "Monthly report",
+  "effort": "high",
+  "text": "Write a monthly performance report: equity curve stats, risk metrics, best/worst, rule adherence %, lessons, goals for next month."
+ },
+ {
+  "id": "13.10.1",
+  "category": "Psychology",
+  "file": "10-psychology",
+  "title": "Tilt breaker",
+  "effort": "medium",
+  "text": "I just lost {n} trades in a row and I feel {emotion}. Ask me 3 questions, then give a concrete reset protocol for the rest of today."
+ },
+ {
+  "id": "13.10.2",
+  "category": "Psychology",
+  "file": "10-psychology",
+  "title": "FOMO check",
+  "effort": "low",
+  "text": "I want to chase {ticker} that's up {x}% today. Walk me through a 60-second checklist before I act."
+ },
+ {
+  "id": "13.10.3",
+  "category": "Psychology",
+  "file": "10-psychology",
+  "title": "Pre-session mindset",
+  "effort": "low",
+  "text": "Give me a 5-line pre-session routine based on my rules {rules} and yesterday's mistake {mistake}."
+ },
+ {
+  "id": "13.10.4",
+  "category": "Psychology",
+  "file": "10-psychology",
+  "title": "If-then plans",
+  "effort": "medium",
+  "text": "Turn my recurring mistakes {list} into if-then implementation intentions I can paste on my monitor."
+ },
+ {
+  "id": "13.10.5",
+  "category": "Psychology",
+  "file": "10-psychology",
+  "title": "Confidence calibration",
+  "effort": "medium",
+  "text": "Here are my last 50 trade predictions with confidence %. Compute calibration (Brier score, calibration buckets) and tell me if I'm over/under-confident."
+ },
+ {
+  "id": "13.10.6",
+  "category": "Psychology",
+  "file": "10-psychology",
+  "title": "Rule commitment contract",
+  "effort": "low",
+  "text": "Draft a personal trading commitment contract with my rules, penalties for breaking them (e.g., size down), and review cadence."
+ },
+ {
+  "id": "13.11.1",
+  "category": "Strategy research",
+  "file": "11-strategy-research",
+  "title": "Idea to hypothesis",
+  "effort": "high",
+  "text": "Turn this idea {idea} into a falsifiable hypothesis, economic rationale, required data, test design, and kill criteria."
+ },
+ {
+  "id": "13.11.2",
+  "category": "Strategy research",
+  "file": "11-strategy-research",
+  "title": "Anomaly literature scan",
+  "effort": "xhigh",
+  "text": "Summarise the evidence for {anomaly} (momentum, value, PEAD, low-vol, seasonality): original findings, post-publication decay, implementation costs, and where it still works."
+ },
+ {
+  "id": "13.11.3",
+  "category": "Strategy research",
+  "file": "11-strategy-research",
+  "title": "Strategy variants generator",
+  "effort": "high",
+  "text": "Given my base strategy {rules}, generate 10 variants (filters, exits, sizing) and a plan to test them without data snooping."
+ },
+ {
+  "id": "13.11.4",
+  "category": "Strategy research",
+  "file": "11-strategy-research",
+  "title": "Regime filter design",
+  "effort": "xhigh",
+  "text": "Design a regime filter (trend/vol/macro) for my strategy and test whether it improves OOS Sharpe and drawdown."
+ },
+ {
+  "id": "13.11.5",
+  "category": "Strategy research",
+  "file": "11-strategy-research",
+  "title": "Persistent-mode research brief",
+  "effort": "max",
+  "text": "(Run in persistent mode, no effort setting) Search for a robust, low-turnover edge in {universe} using daily data {source}. Use walk-forward validation, deflated Sharpe, costs. Document every experiment; stop when you have a candidate that passes or after exhausting the plan."
+ },
+ {
+  "id": "13.11.6",
+  "category": "Strategy research",
+  "file": "11-strategy-research",
+  "title": "Factor exposure",
+  "effort": "high",
+  "text": "Regress my strategy returns on Fama-French 5 factors + momentum (data provided); report betas, alpha t-stat and what my strategy really is."
+ },
+ {
+  "id": "13.11.7",
+  "category": "Strategy research",
+  "file": "11-strategy-research",
+  "title": "Pairs search",
+  "effort": "xhigh",
+  "text": "Find cointegrated pairs in {universe}, rank by half-life and stability, backtest the top 5 with costs, OOS only."
+ },
+ {
+  "id": "13.11.8",
+  "category": "Strategy research",
+  "file": "11-strategy-research",
+  "title": "Seasonality check",
+  "effort": "high",
+  "text": "Test turn-of-month, day-of-week, and pre-holiday effects for {ticker} over 20 years with code; report effect sizes and significance."
+ },
+ {
+  "id": "13.12.1",
+  "category": "Quant math",
+  "file": "12-quant-math",
+  "title": "Explain & compute Sharpe",
+  "effort": "low",
+  "text": "Compute annualised Sharpe and Sortino from these daily returns with code; explain assumptions (rf, 252 days)."
+ },
+ {
+  "id": "13.12.2",
+  "category": "Quant math",
+  "file": "12-quant-math",
+  "title": "Deflated Sharpe",
+  "effort": "xhigh",
+  "text": "I tried {N} strategy variants; best Sharpe {S} over {T} days. Compute the deflated Sharpe ratio and probability of backtest overfitting; explain."
+ },
+ {
+  "id": "13.12.3",
+  "category": "Quant math",
+  "file": "12-quant-math",
+  "title": "VaR three ways",
+  "effort": "high",
+  "text": "Compute 1-day 95% and 99% VaR and CVaR for this portfolio using historical, parametric and Monte Carlo methods; compare."
+ },
+ {
+  "id": "13.12.4",
+  "category": "Quant math",
+  "file": "12-quant-math",
+  "title": "Black-Scholes & Greeks",
+  "effort": "medium",
+  "text": "Implement Black-Scholes price and Greeks in Python, verify put-call parity, and price {option}."
+ },
+ {
+  "id": "13.12.5",
+  "category": "Quant math",
+  "file": "12-quant-math",
+  "title": "Volatility modelling",
+  "effort": "xhigh",
+  "text": "Fit GARCH(1,1) to these returns with arch, forecast 10-day vol, compare with realised and implied."
+ },
+ {
+  "id": "13.12.6",
+  "category": "Quant math",
+  "file": "12-quant-math",
+  "title": "Kalman hedge ratio",
+  "effort": "xhigh",
+  "text": "Estimate a dynamic hedge ratio between {A} and {B} with a Kalman filter; plot and backtest the spread."
+ },
+ {
+  "id": "13.12.7",
+  "category": "Quant math",
+  "file": "12-quant-math",
+  "title": "Risk of ruin",
+  "effort": "medium",
+  "text": "Compute risk of ruin for win rate {p}, payoff {b}, risk {f}% per trade, ruin = −{x}% using simulation."
+ },
+ {
+  "id": "13.12.8",
+  "category": "Quant math",
+  "file": "12-quant-math",
+  "title": "Optimal f / Kelly derivation",
+  "effort": "max",
+  "text": "Derive the Kelly criterion for binary and continuous returns, show why half Kelly is common, and simulate growth vs drawdown for fractions 0.1–1.0."
+ },
+ {
+  "id": "13.13.1",
+  "category": "Macro & news",
+  "file": "13-macro-and-news",
+  "title": "Fed statement diff",
+  "effort": "medium",
+  "text": "Diff this FOMC statement against the previous one; highlight wording changes and their likely market interpretation."
+ },
+ {
+  "id": "13.13.2",
+  "category": "Macro & news",
+  "file": "13-macro-and-news",
+  "title": "Macro regime",
+  "effort": "high",
+  "text": "Using these FRED series (CPI, unemployment, ISM proxy, 2s10s, HY spreads), classify the macro regime and list historically favoured assets with caveats."
+ },
+ {
+  "id": "13.13.3",
+  "category": "Macro & news",
+  "file": "13-macro-and-news",
+  "title": "News impact triage",
+  "effort": "low",
+  "text": "Score these headlines for {tickers}: sentiment, relevance, novelty, expected impact horizon. Ignore promotional or duplicated stories."
+ },
+ {
+  "id": "13.13.4",
+  "category": "Macro & news",
+  "file": "13-macro-and-news",
+  "title": "Earnings season tracker",
+  "effort": "medium",
+  "text": "Summarise earnings season so far: beat rates, guidance trends, sector differences, from the data given."
+ },
+ {
+  "id": "13.13.5",
+  "category": "Macro & news",
+  "file": "13-macro-and-news",
+  "title": "Geopolitical shock playbook",
+  "effort": "high",
+  "text": "Build a playbook for {shock} affecting oil, gold, USD, equities: historical analogues, first-day moves, hedges."
+ },
+ {
+  "id": "13.13.6",
+  "category": "Macro & news",
+  "file": "13-macro-and-news",
+  "title": "Central bank calendar",
+  "effort": "low",
+  "text": "List upcoming central bank meetings for Fed, ECB, BoE, BoJ, RBI with dates and market-implied probabilities (from data provided)."
+ },
+ {
+  "id": "13.14.1",
+  "category": "Forex & futures",
+  "file": "14-forex-and-futures",
+  "title": "FX pair brief",
+  "effort": "medium",
+  "text": "Brief for {pair}: rate differential, recent CB tone, levels, calendar events this week, session timing in IST."
+ },
+ {
+  "id": "13.14.2",
+  "category": "Forex & futures",
+  "file": "14-forex-and-futures",
+  "title": "Futures spec & margin",
+  "effort": "low",
+  "text": "Give contract specs (multiplier, tick size/value, hours) and compute margin and $ risk for {contracts} of {future} with a {ticks}-tick stop."
+ },
+ {
+  "id": "13.14.3",
+  "category": "Forex & futures",
+  "file": "14-forex-and-futures",
+  "title": "Carry trade check",
+  "effort": "high",
+  "text": "Evaluate carry in {pairs}: interest differential, vol-adjusted carry, crash risk, historical drawdowns."
+ },
+ {
+  "id": "13.14.4",
+  "category": "Forex & futures",
+  "file": "14-forex-and-futures",
+  "title": "COT positioning",
+  "effort": "medium",
+  "text": "Interpret this Commitments of Traders data for {market}: positioning extremes and contrarian signals."
+ },
+ {
+  "id": "13.14.5",
+  "category": "Forex & futures",
+  "file": "14-forex-and-futures",
+  "title": "Roll analysis",
+  "effort": "medium",
+  "text": "Explain roll yield and when to roll {future}; compare back-adjusted vs ratio-adjusted continuous series for backtesting."
+ },
+ {
+  "id": "13.15.1",
+  "category": "Prediction markets",
+  "file": "15-prediction-markets",
+  "title": "Edge calculator",
+  "effort": "high",
+  "text": "Market: {question}, YES price {p}. Read the resolution rules, estimate the true probability with base rates and evidence, compute edge after fees and a capped Kelly stake."
+ },
+ {
+  "id": "13.15.2",
+  "category": "Prediction markets",
+  "file": "15-prediction-markets",
+  "title": "Resolution-risk review",
+  "effort": "medium",
+  "text": "List every way this market could resolve unexpectedly given its rules text; rate ambiguity risk."
+ },
+ {
+  "id": "13.15.3",
+  "category": "Prediction markets",
+  "file": "15-prediction-markets",
+  "title": "Correlated markets",
+  "effort": "high",
+  "text": "Find logical inconsistencies across these related markets (prices given) that imply arbitrage or mispricing."
+ },
+ {
+  "id": "13.15.4",
+  "category": "Prediction markets",
+  "file": "15-prediction-markets",
+  "title": "News-to-probability update",
+  "effort": "medium",
+  "text": "Given this new information, update my probability for {market} from {prior}; show reasoning (Bayes-style)."
+ }
+]

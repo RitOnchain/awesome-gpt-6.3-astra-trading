@@ -1,0 +1,261 @@
+[
+ {
+  "n": 1,
+  "name": "premarket-brief",
+  "what": "Build a concise pre-market brief: overnight moves, macro calendar, earnings, news catalysts and watchlist levels",
+  "effort": "medium",
+  "description": "Build a concise pre-market brief: overnight moves, macro calendar, earnings, news catalysts and watchlist levels. Use before the open or when asked 'what's happening today'."
+ },
+ {
+  "n": 2,
+  "name": "chart-image-reader",
+  "what": "Read a chart screenshot and return a structured technical read: timeframe, trend, levels, patterns, indicators, invalidation",
+  "effort": "medium",
+  "description": "Read a chart screenshot and return a structured technical read: timeframe, trend, levels, patterns, indicators, invalidation. Use when a user uploads a chart image."
+ },
+ {
+  "n": 3,
+  "name": "candlestick-pattern-scanner",
+  "what": "Detect candlestick patterns in OHLCV data with code (not by eye) and explain context",
+  "effort": "high",
+  "description": "Detect candlestick patterns in OHLCV data with code (not by eye) and explain context. Use for 'scan for engulfing/doji/hammer' requests."
+ },
+ {
+  "n": 4,
+  "name": "multi-timeframe-analyst",
+  "what": "Top-down multi-timeframe analysis (weekly → daily → 4h → 1h) producing aligned bias, levels and a trigger plan.",
+  "effort": "high",
+  "description": "Top-down multi-timeframe analysis (weekly → daily → 4h → 1h) producing aligned bias, levels and a trigger plan."
+ },
+ {
+  "n": 5,
+  "name": "trade-plan-builder",
+  "what": "Turn an idea into a complete written trade plan with entry, stop, targets, size and checklist",
+  "effort": "medium",
+  "description": "Turn an idea into a complete written trade plan with entry, stop, targets, size and checklist. Use before any entry."
+ },
+ {
+  "n": 6,
+  "name": "position-sizer",
+  "what": "Compute position size for stocks, futures, options, forex and crypto (incl",
+  "effort": "low",
+  "description": "Compute position size for stocks, futures, options, forex and crypto (incl. leverage and contract multipliers)."
+ },
+ {
+  "n": 7,
+  "name": "risk-guardian",
+  "what": "Act as a risk manager that reviews every proposed order against hard limits and portfolio exposure before it is sent.",
+  "effort": "medium",
+  "description": "Act as a risk manager that reviews every proposed order against hard limits and portfolio exposure before it is sent."
+ },
+ {
+  "n": 8,
+  "name": "order-ticket-checker",
+  "what": "Sanity-check an order ticket (side, qty, price, type, TIF, account) to catch fat-finger errors before submission.",
+  "effort": "low",
+  "description": "Sanity-check an order ticket (side, qty, price, type, TIF, account) to catch fat-finger errors before submission."
+ },
+ {
+  "n": 9,
+  "name": "earnings-teardown",
+  "what": "Analyse an earnings release, 10-Q/10-K and call transcript: beats/misses, guidance, margins, tone, and what moved the stock.",
+  "effort": "xhigh",
+  "description": "Analyse an earnings release, 10-Q/10-K and call transcript: beats/misses, guidance, margins, tone, and what moved the stock."
+ },
+ {
+  "n": 10,
+  "name": "10k-deep-dive",
+  "what": "Use the 1M context to read full 10-K(s) and produce a structured business and risk analysis.",
+  "effort": "xhigh",
+  "description": "Use the 1M context to read full 10-K(s) and produce a structured business and risk analysis."
+ },
+ {
+  "n": 11,
+  "name": "options-strategist",
+  "what": "Design and compare options strategies for a view (direction, volatility, time) with payoff, Greeks and risk.",
+  "effort": "high",
+  "description": "Design and compare options strategies for a view (direction, volatility, time) with payoff, Greeks and risk."
+ },
+ {
+  "n": 12,
+  "name": "iv-surface-analyst",
+  "what": "Analyse implied volatility: IV rank/percentile, term structure, skew, and expected move around events.",
+  "effort": "high",
+  "description": "Analyse implied volatility: IV rank/percentile, term structure, skew, and expected move around events."
+ },
+ {
+  "n": 13,
+  "name": "crypto-token-due-diligence",
+  "what": "Due-diligence a crypto token: tokenomics, unlocks, holders, liquidity, contract risk, narrative.",
+  "effort": "high",
+  "description": "Due-diligence a crypto token: tokenomics, unlocks, holders, liquidity, contract risk, narrative."
+ },
+ {
+  "n": 14,
+  "name": "onchain-flow-analyst",
+  "what": "Interpret on-chain flows: exchange in/outflows, whale moves, stablecoin supply, funding and OI.",
+  "effort": "high",
+  "description": "Interpret on-chain flows: exchange in/outflows, whale moves, stablecoin supply, funding and OI."
+ },
+ {
+  "n": 15,
+  "name": "perp-funding-basis",
+  "what": "Analyse perpetual futures funding, basis and open interest to find crowded positioning or carry trades.",
+  "effort": "high",
+  "description": "Analyse perpetual futures funding, basis and open interest to find crowded positioning or carry trades."
+ },
+ {
+  "n": 16,
+  "name": "prediction-market-analyst",
+  "what": "Evaluate prediction-market contracts (Polymarket/Kalshi): implied probability vs your estimate, liquidity, resolution rules.",
+  "effort": "high",
+  "description": "Evaluate prediction-market contracts (Polymarket/Kalshi): implied probability vs your estimate, liquidity, resolution rules."
+ },
+ {
+  "n": 17,
+  "name": "macro-regime-detector",
+  "what": "Classify the macro regime (growth/inflation quadrants, liquidity, risk-on/off) from free macro data.",
+  "effort": "high",
+  "description": "Classify the macro regime (growth/inflation quadrants, liquidity, risk-on/off) from free macro data."
+ },
+ {
+  "n": 18,
+  "name": "news-sentiment-scorer",
+  "what": "Score news headlines/articles for sentiment, relevance and novelty per ticker.",
+  "effort": "low",
+  "description": "Score news headlines/articles for sentiment, relevance and novelty per ticker."
+ },
+ {
+  "n": 19,
+  "name": "backtest-generator",
+  "what": "Write a correct, bias-free backtest for a described strategy in Python (backtesting.py / vectorbt / pandas) including costs.",
+  "effort": "xhigh",
+  "description": "Write a correct, bias-free backtest for a described strategy in Python (backtesting.py / vectorbt / pandas) including costs."
+ },
+ {
+  "n": 20,
+  "name": "backtest-auditor",
+  "what": "Audit an existing backtest for look-ahead, survivorship, overfitting, data snooping, unrealistic fills.",
+  "effort": "xhigh",
+  "description": "Audit an existing backtest for look-ahead, survivorship, overfitting, data snooping, unrealistic fills."
+ },
+ {
+  "n": 21,
+  "name": "strategy-researcher",
+  "what": "Research a strategy idea end to end: hypothesis, literature, data, test design, results, decision.",
+  "effort": "xhigh",
+  "description": "Research a strategy idea end to end: hypothesis, literature, data, test design, results, decision."
+ },
+ {
+  "n": 22,
+  "name": "pine-script-engineer",
+  "what": "Write, convert or debug TradingView Pine Script v6 indicators and strategies.",
+  "effort": "high",
+  "description": "Write, convert or debug TradingView Pine Script v6 indicators and strategies."
+ },
+ {
+  "n": 23,
+  "name": "indicator-coder",
+  "what": "Implement any technical indicator in Python (pandas/numpy) with tests against TA-Lib or pandas-ta.",
+  "effort": "high",
+  "description": "Implement any technical indicator in Python (pandas/numpy) with tests against TA-Lib or pandas-ta."
+ },
+ {
+  "n": 24,
+  "name": "trade-journal-coach",
+  "what": "Turn raw trades into journal entries and coach on behaviour and rule adherence.",
+  "effort": "medium",
+  "description": "Turn raw trades into journal entries and coach on behaviour and rule adherence."
+ },
+ {
+  "n": 25,
+  "name": "performance-analyst",
+  "what": "Compute performance stats from a trade list or equity curve and explain them.",
+  "effort": "medium",
+  "description": "Compute performance stats from a trade list or equity curve and explain them."
+ },
+ {
+  "n": 26,
+  "name": "trading-psychology-coach",
+  "what": "Help the trader handle tilt, FOMO, fear and discipline using CBT-style questions and rules.",
+  "effort": "medium",
+  "description": "Help the trader handle tilt, FOMO, fear and discipline using CBT-style questions and rules."
+ },
+ {
+  "n": 27,
+  "name": "watchlist-screener",
+  "what": "Screen a universe with explicit rules (trend, momentum, volume, fundamentals) using code and data tools.",
+  "effort": "medium",
+  "description": "Screen a universe with explicit rules (trend, momentum, volume, fundamentals) using code and data tools."
+ },
+ {
+  "n": 28,
+  "name": "portfolio-optimizer",
+  "what": "Build a portfolio with mean-variance, risk parity, HRP or Black-Litterman and stress test it.",
+  "effort": "xhigh",
+  "description": "Build a portfolio with mean-variance, risk parity, HRP or Black-Litterman and stress test it."
+ },
+ {
+  "n": 29,
+  "name": "var-stress-tester",
+  "what": "Compute VaR/CVaR (historical, parametric, Monte Carlo) and scenario stress tests for a portfolio.",
+  "effort": "high",
+  "description": "Compute VaR/CVaR (historical, parametric, Monte Carlo) and scenario stress tests for a portfolio."
+ },
+ {
+  "n": 30,
+  "name": "pairs-stat-arb",
+  "what": "Find and test cointegrated pairs and design a mean-reversion pairs strategy.",
+  "effort": "xhigh",
+  "description": "Find and test cointegrated pairs and design a mean-reversion pairs strategy."
+ },
+ {
+  "n": 31,
+  "name": "forex-session-planner",
+  "what": "Plan FX trades around sessions, rate differentials, and calendar events.",
+  "effort": "medium",
+  "description": "Plan FX trades around sessions, rate differentials, and calendar events."
+ },
+ {
+  "n": 32,
+  "name": "futures-roll-and-specs",
+  "what": "Explain and compute futures contract specs, margin, roll dates and continuous-contract adjustments.",
+  "effort": "medium",
+  "description": "Explain and compute futures contract specs, margin, roll dates and continuous-contract adjustments."
+ },
+ {
+  "n": 33,
+  "name": "sec-filing-watcher",
+  "what": "Monitor new SEC filings (8-K, 4, 13D/G, 13F) for a watchlist and summarise material changes.",
+  "effort": "medium",
+  "description": "Monitor new SEC filings (8-K, 4, 13D/G, 13F) for a watchlist and summarise material changes."
+ },
+ {
+  "n": 34,
+  "name": "trading-tutor",
+  "what": "Teach trading concepts step by step to beginners with examples and quizzes.",
+  "effort": "low",
+  "description": "Teach trading concepts step by step to beginners with examples and quizzes."
+ },
+ {
+  "n": 35,
+  "name": "agent-builder",
+  "what": "Scaffold a paper-trading agent: data tools, Astra analysis, risk layer, approvals, journal.",
+  "effort": "xhigh",
+  "description": "Scaffold a paper-trading agent: data tools, Astra analysis, risk layer, approvals, journal."
+ },
+ {
+  "n": 36,
+  "name": "mcp-tool-planner",
+  "what": "Given connected MCP servers, plan which tools to call and in what order for a trading question; minimise calls.",
+  "effort": "low",
+  "description": "Given connected MCP servers, plan which tools to call and in what order for a trading question; minimise calls."
+ },
+ {
+  "n": 37,
+  "name": "research-report-writer",
+  "what": "Produce a professional equity/crypto research note (thesis, valuation, catalysts, risks) as a document.",
+  "effort": "xhigh",
+  "description": "Produce a professional equity/crypto research note (thesis, valuation, catalysts, risks) as a document."
+ }
+]

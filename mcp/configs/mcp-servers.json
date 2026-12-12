@@ -1,0 +1,7 @@
+{
+  "mcpServers": {
+    "alpaca": { "command": "uvx", "args": ["alpaca-mcp-server", "serve"], "env": { "ALPACA_API_KEY": "", "ALPACA_SECRET_KEY": "", "ALPACA_PAPER_TRADE": "True" } },
+    "ccxt":   { "command": "npx", "args": ["-y", "@lazydino/ccxt-mcp"] },
+    "edgar":  { "command": "uvx", "args": ["sec-edgar-mcp"], "env": { "SEC_EDGAR_USER_AGENT": "Your Name you@example.com" } }
+  }
+}

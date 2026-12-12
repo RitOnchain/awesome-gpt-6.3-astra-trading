@@ -1,0 +1,13 @@
+# Codex CLI: paste into ~/.codex/config.toml. Use Alpaca PAPER keys.
+[mcp_servers.alpaca]
+command = "uvx"
+args = ["alpaca-mcp-server", "serve"]
+env = { ALPACA_API_KEY = "...", ALPACA_SECRET_KEY = "...", ALPACA_PAPER_TRADE = "True" }
+
+[mcp_servers.yfinance]
+command = "uvx"
+args = ["yfinance-mcp"]
+
+[mcp_servers.tradingview]
+command = "uvx"
+args = ["tradingview-mcp-server"]

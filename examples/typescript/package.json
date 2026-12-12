@@ -1,0 +1,12 @@
+{
+  "name": "astra-trading-examples",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "hello": "node hello.mjs",
+    "levels": "node levels.mjs data/spy.csv"
+  },
+  "dependencies": {
+    "openai": "^6.0.0"
+  }
+}
